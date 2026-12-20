@@ -117,6 +117,13 @@ h3{font:900 26px/1.15 'Nunito';margin:0}
 .promise b{display:block;font-size:34px;line-height:1.1}
 footer{margin-top:44px;padding:30px 0 40px;text-align:center;font-size:16px;color:#ffffffd0;background:var(--ink)}
 footer a{color:var(--gold)}
+.more{margin-top:14px}
+.more summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font-weight:800;color:#fff;padding:8px 14px;border-radius:999px;border:1px solid #ffffff40}
+.more summary::-webkit-details-marker{display:none}
+.more summary:after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.more[open] summary:after{transform:translateY(2px) rotate(-135deg)}
+.more summary:hover,.more summary:focus-visible{background:#ffffff1a}
+.more address{font-style:normal;margin-top:16px;line-height:1.7;font-size:15px}
 </style>
 </head>
 <body>
@@ -244,6 +251,20 @@ footer a{color:var(--gold)}
 <footer>
   <div class="wrap">
     <p>G2G · Get 2 Gether · <a href="mailto:contato@ge2gether.app">contato@ge2gether.app</a></p>
+    <details class="more">
+      <summary>Learn more</summary>
+      <address>
+        CULA SERVICOS AUXILIARES ADMINISTRATIVOS LTDA<br>
+        CNPJ: 14.457.016/0001-32<br>
+        Al. GREGORIO BOGOSSIAN SOBRINHO 80<br>
+        CASA 181<br>
+        TAMBORE 7<br>
+        SANTANA DE PARNAÍBA - SP<br>
+        06543-385<br>
+        Brazil<br>
+        <a href="tel:+5519996792907">+55 19 99679-2907</a>
+      </address>
+    </details>
   </div>
 </footer>
 <script>

@@ -22,6 +22,7 @@ PLAY_ALT = {'en': 'Get it on Google Play', 'pt': 'Disponível no Google Play', '
 
 T = {
 'en': dict(
+    more='Learn more', country='Brazil',
     flu_name='Fluency',
     title='G2G · Get 2 Gether – Apps for kids',
     desc='Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluency and Play by Ear. No ads.',
@@ -39,6 +40,7 @@ T = {
     how='How we make them', p1='No ads', p2='No data collected from children', p3='Made for each age', p4='In several languages',
     lang_label='Language'),
 'pt': dict(
+    more='Saiba mais', country='Brasil',
     flu_name='Fluência',
     title='G2G · Get 2 Gether – Apps para crianças',
     desc='Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.',
@@ -56,6 +58,7 @@ T = {
     how='Nosso jeito', p1='Sem anúncios', p2='Sem coleta de dados das crianças', p3='Feitos para cada idade', p4='Em vários idiomas',
     lang_label='Idioma'),
 'es': dict(
+    more='Más información', country='Brasil',
     flu_name='Fluidez',
     title='G2G · Get 2 Gether – Apps para niños',
     desc='Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluidez y Jugar a Escuchar. Sin anuncios.',
@@ -73,6 +76,7 @@ T = {
     how='Nuestra forma de hacerlas', p1='Sin anuncios', p2='Sin recoger datos de los niños', p3='Pensadas para cada edad', p4='En varios idiomas',
     lang_label='Idioma'),
 'fr': dict(
+    more='En savoir plus', country='Brésil',
     flu_name='Fluence',
     title='G2G · Get 2 Gether – Applis pour enfants',
     desc='Applis pour enfants par G2G · Get 2 Gether : Winterlight, Tout sur les Poupées, Fluence et Jouer à Écouter. Sans publicité.',
@@ -90,6 +94,7 @@ T = {
     how='Notre façon de faire', p1='Sans publicité', p2='Aucune donnée collectée sur les enfants', p3='Pensées pour chaque âge', p4='En plusieurs langues',
     lang_label='Langue'),
 'de': dict(
+    more='Mehr erfahren', country='Brasilien',
     flu_name='Lesefluss',
     title='G2G · Get 2 Gether – Apps für Kinder',
     desc='Apps für Kinder von G2G · Get 2 Gether: Winterlight, Alles über Puppen, Lesefluss und Spielen mit den Ohren. Ohne Werbung.',
@@ -107,6 +112,7 @@ T = {
     how='So machen wir sie', p1='Ohne Werbung', p2='Keine Daten von Kindern', p3='Für jedes Alter gemacht', p4='In mehreren Sprachen',
     lang_label='Sprache'),
 'it': dict(
+    more='Scopri di più', country='Brasile',
     flu_name='Fluidità',
     title='G2G · Get 2 Gether – App per bambini',
     desc='App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluidità e Giocare ad Ascoltare. Senza pubblicità.',

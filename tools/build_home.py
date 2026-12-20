@@ -22,8 +22,9 @@ PLAY_ALT = {'en': 'Get it on Google Play', 'pt': 'Disponível no Google Play', '
 
 T = {
 'en': dict(
+    flu_name='Fluency',
     title='G2G · Get 2 Gether – Apps for kids',
-    desc='Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluência and Play by Ear. No ads.',
+    desc='Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluency and Play by Ear. No ads.',
     h1='Apps to play and learn',
     lead='Games and stories for children, with no ads and no rush. To play alone or together with a grown-up.',
     out='Out now', out_sub='Get them on iPhone, iPad or Android.',
@@ -38,6 +39,7 @@ T = {
     how='How we make them', p1='No ads', p2='No data collected from children', p3='Made for each age', p4='In several languages',
     lang_label='Language'),
 'pt': dict(
+    flu_name='Fluência',
     title='G2G · Get 2 Gether – Apps para crianças',
     desc='Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.',
     h1='Apps para brincar e aprender',
@@ -54,8 +56,9 @@ T = {
     how='Nosso jeito', p1='Sem anúncios', p2='Sem coleta de dados das crianças', p3='Feitos para cada idade', p4='Em vários idiomas',
     lang_label='Idioma'),
 'es': dict(
+    flu_name='Fluidez',
     title='G2G · Get 2 Gether – Apps para niños',
-    desc='Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluência y Jugar a Escuchar. Sin anuncios.',
+    desc='Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluidez y Jugar a Escuchar. Sin anuncios.',
     h1='Apps para jugar y aprender',
     lead='Juegos e historias para niños, sin anuncios y sin prisa. Para jugar solos o junto a un adulto.',
     out='Ya disponibles', out_sub='Descárgalas en iPhone, iPad o Android.',
@@ -70,8 +73,9 @@ T = {
     how='Nuestra forma de hacerlas', p1='Sin anuncios', p2='Sin recoger datos de los niños', p3='Pensadas para cada edad', p4='En varios idiomas',
     lang_label='Idioma'),
 'fr': dict(
+    flu_name='Fluence',
     title='G2G · Get 2 Gether – Applis pour enfants',
-    desc='Applis pour enfants par G2G · Get 2 Gether : Winterlight, Tout sur les Poupées, Fluência et Jouer à Écouter. Sans publicité.',
+    desc='Applis pour enfants par G2G · Get 2 Gether : Winterlight, Tout sur les Poupées, Fluence et Jouer à Écouter. Sans publicité.',
     h1='Des applis pour jouer et apprendre',
     lead='Des jeux et des histoires pour enfants, sans publicité et sans se presser. Pour jouer seul ou avec un adulte.',
     out='Déjà disponibles', out_sub="Sur iPhone, iPad ou Android.",
@@ -86,8 +90,9 @@ T = {
     how='Notre façon de faire', p1='Sans publicité', p2='Aucune donnée collectée sur les enfants', p3='Pensées pour chaque âge', p4='En plusieurs langues',
     lang_label='Langue'),
 'de': dict(
+    flu_name='Lesefluss',
     title='G2G · Get 2 Gether – Apps für Kinder',
-    desc='Apps für Kinder von G2G · Get 2 Gether: Winterlight, Alles über Puppen, Fluência und Spielen mit den Ohren. Ohne Werbung.',
+    desc='Apps für Kinder von G2G · Get 2 Gether: Winterlight, Alles über Puppen, Lesefluss und Spielen mit den Ohren. Ohne Werbung.',
     h1='Apps zum Spielen und Lernen',
     lead='Spiele und Geschichten für Kinder, ohne Werbung und ohne Zeitdruck. Allein oder zusammen mit einem Erwachsenen.',
     out='Jetzt erhältlich', out_sub='Für iPhone, iPad und Android.',
@@ -102,8 +107,9 @@ T = {
     how='So machen wir sie', p1='Ohne Werbung', p2='Keine Daten von Kindern', p3='Für jedes Alter gemacht', p4='In mehreren Sprachen',
     lang_label='Sprache'),
 'it': dict(
+    flu_name='Fluidità',
     title='G2G · Get 2 Gether – App per bambini',
-    desc='App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluência e Giocare ad Ascoltare. Senza pubblicità.',
+    desc='App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluidità e Giocare ad Ascoltare. Senza pubblicità.',
     h1='App per giocare e imparare',
     lead='Giochi e storie per bambini, senza pubblicità e senza fretta. Da giocare da soli o insieme a un adulto.',
     out='Già disponibili', out_sub='Su iPhone, iPad o Android.',

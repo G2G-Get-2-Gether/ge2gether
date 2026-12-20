@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G2G · Get 2 Gether – Apps para crianças</title>
+<meta name="description" content="Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.">
+<meta property="og:title" content="G2G · Get 2 Gether – Apps para crianças">
+<meta property="og:description" content="Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.">
+<meta property="og:image" content="https://ge2gether.app/img/bonecas.jpg">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ge2gether.app/pt/"><meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://ge2gether.app/pt/">
+<link rel="alternate" hreflang="en" href="https://ge2gether.app/">
+<link rel="alternate" hreflang="pt-BR" href="https://ge2gether.app/pt/">
+<link rel="alternate" hreflang="es" href="https://ge2gether.app/es/">
+<link rel="alternate" hreflang="fr" href="https://ge2gether.app/fr/">
+<link rel="alternate" hreflang="de" href="https://ge2gether.app/de/">
+<link rel="alternate" hreflang="it" href="https://ge2gether.app/it/">
+<link rel="alternate" hreflang="x-default" href="https://ge2gether.app/">
+<meta name="theme-color" content="#1d2340">
+<link rel="icon" href="../img/winterlight-icon.png">
+<style>
+@font-face{font-family:'Nunito';src:url(../winterlight/fonts/Nunito-Variable.woff2) format('woff2');font-weight:200 1000;font-display:swap}
+:root{--ink:#1d2340;--cream:#fff8ef;--gold:#ffd23f;--pink:#ff6fa5;--sky:#5ab8ff;--mint:#3ec99a;--violet:#8a6cff}
+*{box-sizing:border-box}
+body{margin:0;font:400 19px/1.55 'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+/* topo */
+.lang{position:absolute;top:16px;right:18px;z-index:2;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:calc(100% - 36px)}
+.lang a{font:800 14px/1 'Nunito';color:#fff;text-decoration:none;background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:8px 11px}
+.lang a:hover,.lang a:focus-visible{background:#ffffff40}
+.lang a[aria-current]{background:var(--gold);color:#5a3a00;border-color:var(--gold)}
+@media (max-width:600px){.lang{position:relative;top:auto;right:auto;justify-content:center;margin:-40px auto 22px;max-width:none}}
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:64px 0 96px;background:linear-gradient(160deg,#2a1f6b 0%,#4b3bb0 45%,#ff6fa5 100%)}
+header:before{content:"";position:absolute;inset:0;background:radial-gradient(3px 3px at 40px 50px,#fff9,transparent),radial-gradient(2px 2px at 150px 120px,#fff8,transparent),radial-gradient(3px 3px at 260px 40px,#fff7,transparent),radial-gradient(2px 2px at 330px 170px,#fff9,transparent);background-size:380px 220px;opacity:.8}
+header .wrap{position:relative}
+.brand{display:inline-block;font:900 15px/1 'Nunito';letter-spacing:.18em;text-transform:uppercase;background:#ffffff26;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px}
+h1{font:900 clamp(40px,7vw,72px)/1.05 'Nunito';margin:22px 0 0;text-shadow:0 4px 24px #0004}
+.lead{max-width:680px;margin:16px auto 0;font-size:clamp(19px,2.4vw,23px);opacity:.95}
+.wave{display:block;width:100%;height:60px;margin-top:-59px;position:relative}
+
+/* seções */
+section{padding:36px 0 24px}
+h2{font:900 clamp(28px,4vw,40px)/1.1 'Nunito';text-align:center;margin:0}
+.sub{text-align:center;margin:8px auto 0;max-width:620px;opacity:.75}
+
+/* apps lançados */
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px;margin-top:32px}
+.card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 8px 0 #0000000d,0 16px 36px #1d234018;display:flex;flex-direction:column}
+.shot{aspect-ratio:16/9;object-fit:cover;width:100%}
+.shot.full{aspect-ratio:1200/514;margin:auto 0}
+.card:has(.full){background:linear-gradient(#bfe3ff,#fff 40%)}
+.body{padding:22px 26px 28px;display:flex;flex-direction:column;flex:1}
+.head{display:flex;align-items:center;gap:16px}
+.icon{width:76px;height:76px;border-radius:18px;box-shadow:0 4px 14px #0003;flex:none;margin-top:-56px;border:4px solid #fff;background:#fff}
+h3{font:900 26px/1.15 'Nunito';margin:0}
+.age{display:inline-block;margin-top:6px;font:800 14px/1 'Nunito';padding:6px 11px;border-radius:999px;background:#eef3ff;color:#2b3d8f}
+.card p{margin:14px 0 0}
+.facts{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{font:700 14px/1 'Nunito';background:#f6f2ea;border-radius:999px;padding:8px 12px}
+.stores{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;margin-top:auto;padding-top:22px}
+.stores a{display:block;line-height:0;border-radius:10px;transition:transform .15s}
+.stores a:hover,.stores a:focus-visible{transform:translateY(-2px)}
+.stores .apple img{height:52px;width:auto}
+/* o selo do Google vem com margem transparente: corta para ficar da mesma altura do da Apple */
+.stores .google{overflow:hidden;height:52px}
+.stores .google img{height:78px;width:auto;margin:-13px -11px}
+
+/* em construção */
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:30px}
+.tile{position:relative;border-radius:26px;padding:26px 26px 28px;color:#fff;overflow:hidden}
+.tile.flu{background:linear-gradient(150deg,#1f4f7a,#3a8fd9 70%,#7fd0ff)}
+.tile.ouv{background:linear-gradient(150deg,#16604c,#2fb38a 70%,#9ee8b9)}
+.tile .em{font-size:52px;line-height:1}
+.tile h3{margin-top:12px}
+.tile p{margin:10px 0 0;opacity:.95}
+.badge{position:absolute;top:18px;right:18px;font:900 12px/1 'Nunito';letter-spacing:.08em;text-transform:uppercase;background:#ffffff2e;border:1px solid #ffffff70;border-radius:999px;padding:8px 11px}
+
+/* compromisso + rodapé */
+.promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:28px}
+.promise div{background:#fff;border-radius:22px;padding:20px;text-align:center;box-shadow:0 6px 18px #1d234012}
+.promise b{display:block;font-size:34px;line-height:1.1}
+footer{margin-top:44px;padding:30px 0 40px;text-align:center;font-size:16px;color:#ffffffd0;background:var(--ink)}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <nav class="lang" aria-label="Idioma">
+    <a href="../" data-l="en" lang="en">EN</a>
+    <a href="./" data-l="pt" lang="pt-BR" aria-current="page">PT</a>
+    <a href="../es/" data-l="es" lang="es">ES</a>
+    <a href="../fr/" data-l="fr" lang="fr">FR</a>
+    <a href="../de/" data-l="de" lang="de">DE</a>
+    <a href="../it/" data-l="it" lang="it">IT</a>
+  </nav>
+  <div class="wrap">
+    <span class="brand">G2G · Get 2 Gether</span>
+    <h1>Apps para brincar e aprender</h1>
+    <p class="lead">Jogos e histórias para crianças, sem anúncios e sem pressa. Para brincar sozinho ou junto com quem cuida.</p>
+  </div>
+</header>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30Q360 0 720 30T1440 30V60Z" fill="#fff8ef"/></svg>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>Já nas lojas</h2>
+    <p class="sub">Baixe no iPhone, no iPad ou no Android.</p>
+    <div class="apps">
+
+      <article class="card">
+        <img class="shot" src="../img/winterlight.jpg" alt="" loading="lazy" width="1100" height="619">
+        <div class="body">
+          <div class="head">
+            <img class="icon" src="../img/winterlight-icon.png" alt="" width="76" height="76">
+            <div><h3>Winterlight</h3><span class="age">3 a 8 anos</span></div>
+          </div>
+          <p>Uma caça ao tesouro de Natal: 32 cenas grandes desenhadas à mão, cada uma com 12 tesouros escondidos para encontrar.</p>
+          <ul class="facts">
+            <li>Sem anúncios</li>
+            <li>Sem cadastro</li>
+            <li>Em 6 idiomas</li>
+            <li>Funciona sem internet</li>
+          </ul>
+          <div class="stores">
+            <a class="apple" href="https://apps.apple.com/app/winterlight/id6832132771" rel="noopener"><img src="../img/appstore-en.svg" alt="Baixar na App Store"></a>
+            <a class="google" href="https://play.google.com/store/apps/details?id=com.g2g.winterlight" rel="noopener"><img src="../img/play-pt.png" alt="Disponível no Google Play"></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="shot full" src="../img/bonecas.jpg" alt="" loading="lazy" width="1200" height="514">
+        <div class="body">
+          <div class="head">
+            <img class="icon" src="../img/bonecas-icon.png" alt="" width="76" height="76">
+            <div><h3>A Casa de Boneca dos Sonhos!</h3><span class="age">5 a 8 anos</span></div>
+          </div>
+          <p>Uma casa de bonecas com dez brincadeiras: arrumar a mala, cuidar da bebê, salão de cabelo, cozinha, desfile, slime e festa. Cinco amigas para escolher.</p>
+          <ul class="facts">
+            <li>Sem anúncios</li>
+            <li>Sem cadastro</li>
+            <li>Narração em 6 idiomas</li>
+            <li>Funciona sem internet</li>
+          </ul>
+          <div class="stores">
+            <a class="apple" href="https://apps.apple.com/app/id6840799531" rel="noopener"><img src="../img/appstore-en.svg" alt="Baixar na App Store"></a>
+            <a class="google" href="https://play.google.com/store/apps/details?id=com.ge2gether.bonecas" rel="noopener"><img src="../img/play-pt.png" alt="Disponível no Google Play"></a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Em construção</h2>
+    <p class="sub">Os próximos apps que estamos preparando.</p>
+    <div class="soon">
+      <article class="tile flu">
+        <span class="badge">Em breve</span>
+        <div class="em" aria-hidden="true">📖✨</div>
+        <h3>Fluência</h3>
+        <p>Para quem está aprendendo a ler: a história está muda e coberta de névoa, e ganha vida quando a criança lê em voz alta.</p>
+      </article>
+      <article class="tile ouv">
+        <span class="badge">Em breve</span>
+        <div class="em" aria-hidden="true">👂🏠</div>
+        <h3>Brincar de Ouvir</h3>
+        <p>O celular dá a partida e a brincadeira acontece fora da tela: procuras pela casa e histórias calmas para a hora de dormir.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Nosso jeito</h2>
+    <div class="promise">
+      <div><b>🚫</b>Sem anúncios</div>
+      <div><b>🔒</b>Sem coleta de dados das crianças</div>
+      <div><b>🧒</b>Feitos para cada idade</div>
+      <div><b>🌍</b>Em vários idiomas</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>G2G · Get 2 Gether · <a href="mailto:contato@ge2gether.app">contato@ge2gether.app</a></p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('g2g-lang',a.dataset.l)}catch(e){}})});
+</script>
+</body>
+</html>

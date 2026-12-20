@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Gera a página principal da G2G em 6 idiomas.
+
+   /index.html            inglês (padrão); na 1ª visita manda para o idioma do sistema
+   /pt/ /es/ /fr/ /de/ /it/  as outras línguas
+Uso: python3 tools/build_home.py   (na raiz do repositório ge2gether)
+Quem escolhe um idioma no seletor fica nele (localStorage 'g2g-lang').
+Os textos ficam em T abaixo; a pasta /winterlight/ é do tools/build-site.py do repositório Winterlight.
+"""
+import os
+
+RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+DOMINIO = 'https://ge2gether.app'
+LANGS = ['en', 'pt', 'es', 'fr', 'de', 'it']
+NOMES = {'en': 'English', 'pt': 'Português', 'es': 'Español', 'fr': 'Français', 'de': 'Deutsch', 'it': 'Italiano'}
+HTML_LANG = {'en': 'en', 'pt': 'pt-BR', 'es': 'es', 'fr': 'fr', 'de': 'de', 'it': 'it'}
+OG_LOCALE = {'en': 'en_US', 'pt': 'pt_BR', 'es': 'es_ES', 'fr': 'fr_FR', 'de': 'de_DE', 'it': 'it_IT'}
+APP_STORE_ALT = {'en': 'Download on the App Store', 'pt': 'Baixar na App Store', 'es': 'Descargar en el App Store',
+                 'fr': "Télécharger dans l'App Store", 'de': 'Laden im App Store', 'it': "Scarica su App Store"}
+PLAY_ALT = {'en': 'Get it on Google Play', 'pt': 'Disponível no Google Play', 'es': 'Disponible en Google Play',
+            'fr': 'Disponible sur Google Play', 'de': 'Jetzt bei Google Play', 'it': 'Disponibile su Google Play'}
+
+T = {
+'en': dict(
+    title='G2G · Get 2 Gether – Apps for kids',
+    desc='Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluência and Play by Ear. No ads.',
+    h1='Apps to play and learn',
+    lead='Games and stories for children, with no ads and no rush. To play alone or together with a grown-up.',
+    out='Out now', out_sub='Get them on iPhone, iPad or Android.',
+    wl_age='Ages 3 to 8', wl_txt='A Christmas treasure hunt: 32 big hand-drawn scenes, each with 12 hidden treasures to find.',
+    bo_name='All About the Dollhouse', bo_age='Ages 5 to 8',
+    bo_txt='A dollhouse with ten games: pack the suitcase, care for the baby, hair salon, kitchen, fashion show, slime and a party. Five friends to choose from.',
+    no_ads='No ads', no_acc='No accounts', six='In 6 languages', narr='Narrated in 6 languages', offline='Works offline',
+    soon='Coming soon', soon_sub='The next apps we are working on.', badge='Soon',
+    flu_txt='For early readers: the story is silent and covered in mist, and comes to life when the child reads it aloud.',
+    ouv_name='Play by Ear',
+    ouv_txt='The phone gets things started and the fun happens away from the screen: hunts around the house and calm bedtime stories.',
+    how='How we make them', p1='No ads', p2='No data collected from children', p3='Made for each age', p4='In several languages',
+    lang_label='Language'),
+'pt': dict(
+    title='G2G · Get 2 Gether – Apps para crianças',
+    desc='Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.',
+    h1='Apps para brincar e aprender',
+    lead='Jogos e histórias para crianças, sem anúncios e sem pressa. Para brincar sozinho ou junto com quem cuida.',
+    out='Já nas lojas', out_sub='Baixe no iPhone, no iPad ou no Android.',
+    wl_age='3 a 8 anos', wl_txt='Uma caça ao tesouro de Natal: 32 cenas grandes desenhadas à mão, cada uma com 12 tesouros escondidos para encontrar.',
+    bo_name='A Casa de Boneca dos Sonhos!', bo_age='5 a 8 anos',
+    bo_txt='Uma casa de bonecas com dez brincadeiras: arrumar a mala, cuidar da bebê, salão de cabelo, cozinha, desfile, slime e festa. Cinco amigas para escolher.',
+    no_ads='Sem anúncios', no_acc='Sem cadastro', six='Em 6 idiomas', narr='Narração em 6 idiomas', offline='Funciona sem internet',
+    soon='Em construção', soon_sub='Os próximos apps que estamos preparando.', badge='Em breve',
+    flu_txt='Para quem está aprendendo a ler: a história está muda e coberta de névoa, e ganha vida quando a criança lê em voz alta.',
+    ouv_name='Brincar de Ouvir',
+    ouv_txt='O celular dá a partida e a brincadeira acontece fora da tela: procuras pela casa e histórias calmas para a hora de dormir.',
+    how='Nosso jeito', p1='Sem anúncios', p2='Sem coleta de dados das crianças', p3='Feitos para cada idade', p4='Em vários idiomas',
+    lang_label='Idioma'),
+'es': dict(
+    title='G2G · Get 2 Gether – Apps para niños',
+    desc='Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluência y Jugar a Escuchar. Sin anuncios.',
+    h1='Apps para jugar y aprender',
+    lead='Juegos e historias para niños, sin anuncios y sin prisa. Para jugar solos o junto a un adulto.',
+    out='Ya disponibles', out_sub='Descárgalas en iPhone, iPad o Android.',
+    wl_age='De 3 a 8 años', wl_txt='Una búsqueda del tesoro navideña: 32 grandes escenas dibujadas a mano, cada una con 12 tesoros escondidos.',
+    bo_name='Todo sobre Muñecas', bo_age='De 5 a 8 años',
+    bo_txt='Una casa de muñecas con diez juegos: hacer la maleta, cuidar al bebé, peluquería, cocina, desfile, slime y una fiesta. Cinco amigas para elegir.',
+    no_ads='Sin anuncios', no_acc='Sin registro', six='En 6 idiomas', narr='Narrado en 6 idiomas', offline='Funciona sin internet',
+    soon='En construcción', soon_sub='Las próximas apps que estamos preparando.', badge='Pronto',
+    flu_txt='Para quienes empiezan a leer: la historia está muda y cubierta de niebla, y cobra vida cuando el niño la lee en voz alta.',
+    ouv_name='Jugar a Escuchar',
+    ouv_txt='El móvil da la salida y la diversión ocurre fuera de la pantalla: búsquedas por la casa e historias tranquilas para dormir.',
+    how='Nuestra forma de hacerlas', p1='Sin anuncios', p2='Sin recoger datos de los niños', p3='Pensadas para cada edad', p4='En varios idiomas',
+    lang_label='Idioma'),
+'fr': dict(
+    title='G2G · Get 2 Gether – Applis pour enfants',
+    desc='Applis pour enfants par G2G · Get 2 Gether : Winterlight, Tout sur les Poupées, Fluência et Jouer à Écouter. Sans publicité.',
+    h1='Des applis pour jouer et apprendre',
+    lead='Des jeux et des histoires pour enfants, sans publicité et sans se presser. Pour jouer seul ou avec un adulte.',
+    out='Déjà disponibles', out_sub="Sur iPhone, iPad ou Android.",
+    wl_age='De 3 à 8 ans', wl_txt='Une chasse au trésor de Noël : 32 grandes scènes dessinées à la main, chacune avec 12 trésors cachés à trouver.',
+    bo_name='Tout sur les Poupées', bo_age='De 5 à 8 ans',
+    bo_txt='Une maison de poupées avec dix jeux : faire la valise, soigner le bébé, salon de coiffure, cuisine, défilé, slime et une fête. Cinq amies au choix.',
+    no_ads='Sans publicité', no_acc='Sans compte', six='En 6 langues', narr='Narration en 6 langues', offline='Fonctionne hors ligne',
+    soon='En préparation', soon_sub='Les prochaines applis sur lesquelles nous travaillons.', badge='Bientôt',
+    flu_txt="Pour les jeunes lecteurs : l'histoire est muette et couverte de brume, et elle prend vie quand l'enfant la lit à voix haute.",
+    ouv_name='Jouer à Écouter',
+    ouv_txt="Le téléphone donne le départ et le jeu se passe loin de l'écran : chasses dans la maison et histoires calmes pour le coucher.",
+    how='Notre façon de faire', p1='Sans publicité', p2='Aucune donnée collectée sur les enfants', p3='Pensées pour chaque âge', p4='En plusieurs langues',
+    lang_label='Langue'),
+'de': dict(
+    title='G2G · Get 2 Gether – Apps für Kinder',
+    desc='Apps für Kinder von G2G · Get 2 Gether: Winterlight, Alles über Puppen, Fluência und Spielen mit den Ohren. Ohne Werbung.',
+    h1='Apps zum Spielen und Lernen',
+    lead='Spiele und Geschichten für Kinder, ohne Werbung und ohne Zeitdruck. Allein oder zusammen mit einem Erwachsenen.',
+    out='Jetzt erhältlich', out_sub='Für iPhone, iPad und Android.',
+    wl_age='3 bis 8 Jahre', wl_txt='Eine weihnachtliche Schatzsuche: 32 große, handgezeichnete Szenen mit je 12 versteckten Schätzen.',
+    bo_name='Alles über Puppen', bo_age='5 bis 8 Jahre',
+    bo_txt='Ein Puppenhaus mit zehn Spielen: Koffer packen, Baby pflegen, Friseursalon, Küche, Modenschau, Schleim und eine Party. Fünf Freundinnen zur Auswahl.',
+    no_ads='Ohne Werbung', no_acc='Ohne Konto', six='In 6 Sprachen', narr='Erzählt in 6 Sprachen', offline='Funktioniert offline',
+    soon='In Arbeit', soon_sub='Die nächsten Apps, an denen wir arbeiten.', badge='Bald',
+    flu_txt='Für Leseanfänger: Die Geschichte ist stumm und von Nebel bedeckt und erwacht zum Leben, wenn das Kind sie laut vorliest.',
+    ouv_name='Spielen mit den Ohren',
+    ouv_txt='Das Handy gibt den Startschuss, und der Spaß passiert abseits des Bildschirms: Suchspiele im Haus und ruhige Gutenachtgeschichten.',
+    how='So machen wir sie', p1='Ohne Werbung', p2='Keine Daten von Kindern', p3='Für jedes Alter gemacht', p4='In mehreren Sprachen',
+    lang_label='Sprache'),
+'it': dict(
+    title='G2G · Get 2 Gether – App per bambini',
+    desc='App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluência e Giocare ad Ascoltare. Senza pubblicità.',
+    h1='App per giocare e imparare',
+    lead='Giochi e storie per bambini, senza pubblicità e senza fretta. Da giocare da soli o insieme a un adulto.',
+    out='Già disponibili', out_sub='Su iPhone, iPad o Android.',
+    wl_age='Dai 3 agli 8 anni', wl_txt='Una caccia al tesoro di Natale: 32 grandi scene disegnate a mano, ognuna con 12 tesori nascosti da trovare.',
+    bo_name='Tutto sulle Bambole', bo_age='Dai 5 agli 8 anni',
+    bo_txt='Una casa delle bambole con dieci giochi: fare la valigia, curare la bebè, parrucchiere, cucina, sfilata, slime e una festa. Cinque amiche tra cui scegliere.',
+    no_ads='Senza pubblicità', no_acc='Senza account', six='In 6 lingue', narr='Narrato in 6 lingue', offline='Funziona offline',
+    soon='In arrivo', soon_sub='Le prossime app a cui stiamo lavorando.', badge='Presto',
+    flu_txt="Per chi impara a leggere: la storia è muta e coperta di nebbia, e prende vita quando il bambino la legge ad alta voce.",
+    ouv_name='Giocare ad Ascoltare',
+    ouv_txt='Il telefono dà il via e il gioco avviene lontano dallo schermo: cacce in casa e storie tranquille per la nanna.',
+    how='Il nostro modo di farle', p1='Senza pubblicità', p2='Nessun dato raccolto sui bambini', p3='Pensate per ogni età', p4='In più lingue',
+    lang_label='Lingua'),
+}
+
+
+def url(l):
+    return DOMINIO + '/' if l == 'en' else '%s/%s/' % (DOMINIO, l)
+
+
+def href(de, para):
+    """Link relativo da página do idioma `de` para a do idioma `para`."""
+    if de == 'en':
+        return './' if para == 'en' else para + '/'
+    return '../' if para == 'en' else ('./' if para == de else '../' + para + '/')
+
+
+REDIRECT = '''<script>
+/* 1ª visita: manda para o idioma do sistema. Quem escolhe no seletor fica nele. */
+(function(){try{var s=localStorage.getItem('g2g-lang'),ok={pt:1,es:1,fr:1,de:1,it:1},t=null;
+ if(s){if(ok[s])t=s}else{var L=navigator.languages||[navigator.language||'en'];for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().slice(0,2);if(c==='en')break;if(ok[c]){t=c;break}}}
+ if(t)location.replace(t+'/'+location.search+location.hash)}catch(e){}})();
+</script>
+'''
+
+SAVE = '''<script>
+document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('g2g-lang',a.dataset.l)}catch(e){}})});
+</script>
+'''
+
+
+def render(l):
+    t = T[l]
+    r = '' if l == 'en' else '../'
+    alts = '\n'.join('<link rel="alternate" hreflang="%s" href="%s">' % (HTML_LANG[x], url(x)) for x in LANGS)
+    alts += '\n<link rel="alternate" hreflang="x-default" href="%s">' % url('en')
+    langs = '\n    '.join('<a href="%s" data-l="%s" lang="%s"%s>%s</a>' % (
+        href(l, x), x, HTML_LANG[x], ' aria-current="page"' if x == l else '', x.upper()) for x in LANGS)
+    s = TEMPLATE
+    s = s.replace('{R}', r).replace('{REDIRECT}', REDIRECT if l == 'en' else '').replace('{SAVE}', SAVE)
+    s = s.replace('{HTML_LANG}', HTML_LANG[l]).replace('{URL}', url(l)).replace('{ALTS}', alts)
+    s = s.replace('{OG_LOCALE}', OG_LOCALE[l]).replace('{LANGS}', langs)
+    s = s.replace('{APPLE_ALT}', APP_STORE_ALT[l]).replace('{PLAY_ALT}', PLAY_ALT[l]).replace('{L}', l)
+    for k, v in t.items():
+        s = s.replace('{%s}' % k, v)
+    return s
+
+
+TEMPLATE = open(os.path.join(RAIZ, 'tools', 'home_template.html'), encoding='utf-8').read()
+
+for l in LANGS:
+    d = RAIZ if l == 'en' else os.path.join(RAIZ, l)
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(render(l))
+    print('ok', l)

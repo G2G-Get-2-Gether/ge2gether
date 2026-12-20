@@ -1,15 +1,28 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>G2G · Get 2 Gether – Apps para crianças</title>
-<meta name="description" content="Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.">
-<meta property="og:title" content="G2G · Get 2 Gether – Apps para crianças">
-<meta property="og:description" content="Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.">
+<script>
+/* 1ª visita: manda para o idioma do sistema. Quem escolhe no seletor fica nele. */
+(function(){try{var s=localStorage.getItem('g2g-lang'),ok={pt:1,es:1,fr:1,de:1,it:1},t=null;
+ if(s){if(ok[s])t=s}else{var L=navigator.languages||[navigator.language||'en'];for(var i=0;i<L.length;i++){var c=String(L[i]).toLowerCase().slice(0,2);if(c==='en')break;if(ok[c]){t=c;break}}}
+ if(t)location.replace(t+'/'+location.search+location.hash)}catch(e){}})();
+</script>
+<title>G2G · Get 2 Gether – Apps for kids</title>
+<meta name="description" content="Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluência and Play by Ear. No ads.">
+<meta property="og:title" content="G2G · Get 2 Gether – Apps for kids">
+<meta property="og:description" content="Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluência and Play by Ear. No ads.">
 <meta property="og:image" content="https://ge2gether.app/img/bonecas.jpg">
-<meta property="og:type" content="website"><meta property="og:url" content="https://ge2gether.app/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ge2gether.app/"><meta property="og:locale" content="en_US">
 <link rel="canonical" href="https://ge2gether.app/">
+<link rel="alternate" hreflang="en" href="https://ge2gether.app/">
+<link rel="alternate" hreflang="pt-BR" href="https://ge2gether.app/pt/">
+<link rel="alternate" hreflang="es" href="https://ge2gether.app/es/">
+<link rel="alternate" hreflang="fr" href="https://ge2gether.app/fr/">
+<link rel="alternate" hreflang="de" href="https://ge2gether.app/de/">
+<link rel="alternate" hreflang="it" href="https://ge2gether.app/it/">
+<link rel="alternate" hreflang="x-default" href="https://ge2gether.app/">
 <meta name="theme-color" content="#1d2340">
 <link rel="icon" href="img/winterlight-icon.png">
 <style>
@@ -20,20 +33,19 @@ body{margin:0;font:400 19px/1.55 'Nunito',system-ui,sans-serif;color:var(--ink);
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-[data-en]{display:none}
-html[lang=en] [data-pt]{display:none}
-html[lang=en] [data-en]{display:revert}
 
 /* topo */
+.lang{position:absolute;top:16px;right:18px;z-index:2;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:calc(100% - 36px)}
+.lang a{font:800 14px/1 'Nunito';color:#fff;text-decoration:none;background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:8px 11px}
+.lang a:hover,.lang a:focus-visible{background:#ffffff40}
+.lang a[aria-current]{background:var(--gold);color:#5a3a00;border-color:var(--gold)}
+@media (max-width:600px){.lang{position:relative;top:auto;right:auto;justify-content:center;margin:-40px auto 22px;max-width:none}}
 header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:64px 0 96px;background:linear-gradient(160deg,#2a1f6b 0%,#4b3bb0 45%,#ff6fa5 100%)}
 header:before{content:"";position:absolute;inset:0;background:radial-gradient(3px 3px at 40px 50px,#fff9,transparent),radial-gradient(2px 2px at 150px 120px,#fff8,transparent),radial-gradient(3px 3px at 260px 40px,#fff7,transparent),radial-gradient(2px 2px at 330px 170px,#fff9,transparent);background-size:380px 220px;opacity:.8}
 header .wrap{position:relative}
 .brand{display:inline-block;font:900 15px/1 'Nunito';letter-spacing:.18em;text-transform:uppercase;background:#ffffff26;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px}
 h1{font:900 clamp(40px,7vw,72px)/1.05 'Nunito';margin:22px 0 0;text-shadow:0 4px 24px #0004}
 .lead{max-width:680px;margin:16px auto 0;font-size:clamp(19px,2.4vw,23px);opacity:.95}
-.lang{position:absolute;top:16px;right:18px;z-index:2;display:flex;gap:6px}
-.lang button{font:800 14px/1 'Nunito';color:#fff;background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:8px 12px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--gold);color:#5a3a00;border-color:var(--gold)}
 .wave{display:block;width:100%;height:60px;margin-top:-59px;position:relative}
 
 /* seções */
@@ -55,7 +67,7 @@ h3{font:900 26px/1.15 'Nunito';margin:0}
 .card p{margin:14px 0 0}
 .facts{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .facts li{font:700 14px/1 'Nunito';background:#f6f2ea;border-radius:999px;padding:8px 12px}
-.stores{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:auto;padding-top:22px}
+.stores{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;margin-top:auto;padding-top:22px}
 .stores a{display:block;line-height:0;border-radius:10px;transition:transform .15s}
 .stores a:hover,.stores a:focus-visible{transform:translateY(-2px)}
 .stores .apple img{height:52px;width:auto}
@@ -83,14 +95,18 @@ footer a{color:var(--gold)}
 </head>
 <body>
 <header>
-  <div class="lang" role="group" aria-label="Idioma / Language">
-    <button type="button" data-set="pt" aria-pressed="true">PT</button>
-    <button type="button" data-set="en" aria-pressed="false">EN</button>
-  </div>
+  <nav class="lang" aria-label="Language">
+    <a href="./" data-l="en" lang="en" aria-current="page">EN</a>
+    <a href="pt/" data-l="pt" lang="pt-BR">PT</a>
+    <a href="es/" data-l="es" lang="es">ES</a>
+    <a href="fr/" data-l="fr" lang="fr">FR</a>
+    <a href="de/" data-l="de" lang="de">DE</a>
+    <a href="it/" data-l="it" lang="it">IT</a>
+  </nav>
   <div class="wrap">
     <span class="brand">G2G · Get 2 Gether</span>
-    <h1><span data-pt>Apps para brincar e aprender</span><span data-en>Apps to play and learn</span></h1>
-    <p class="lead"><span data-pt>Jogos e histórias para crianças, sem anúncios e sem pressa. Para brincar sozinho ou junto com quem cuida.</span><span data-en>Games and stories for children, with no ads and no rush. To play alone or together with a grown-up.</span></p>
+    <h1>Apps to play and learn</h1>
+    <p class="lead">Games and stories for children, with no ads and no rush. To play alone or together with a grown-up.</p>
   </div>
 </header>
 <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30Q360 0 720 30T1440 30V60Z" fill="#fff8ef"/></svg>
@@ -98,8 +114,8 @@ footer a{color:var(--gold)}
 <main>
 <section>
   <div class="wrap">
-    <h2><span data-pt>Já nas lojas</span><span data-en>Out now</span></h2>
-    <p class="sub"><span data-pt>Baixe no iPhone, no iPad ou no Android.</span><span data-en>Get them on iPhone, iPad or Android.</span></p>
+    <h2>Out now</h2>
+    <p class="sub">Get them on iPhone, iPad or Android.</p>
     <div class="apps">
 
       <article class="card">
@@ -107,18 +123,18 @@ footer a{color:var(--gold)}
         <div class="body">
           <div class="head">
             <img class="icon" src="img/winterlight-icon.png" alt="" width="76" height="76">
-            <div><h3>Winterlight</h3><span class="age"><span data-pt>3 a 8 anos</span><span data-en>Ages 3 to 8</span></span></div>
+            <div><h3>Winterlight</h3><span class="age">Ages 3 to 8</span></div>
           </div>
-          <p><span data-pt>Uma caça ao tesouro de Natal: 32 cenas grandes desenhadas à mão, cada uma com 12 tesouros escondidos para encontrar.</span><span data-en>A Christmas treasure hunt: 32 big hand-drawn scenes, each with 12 hidden treasures to find.</span></p>
+          <p>A Christmas treasure hunt: 32 big hand-drawn scenes, each with 12 hidden treasures to find.</p>
           <ul class="facts">
-            <li><span data-pt>Sem anúncios</span><span data-en>No ads</span></li>
-            <li><span data-pt>Sem cadastro</span><span data-en>No accounts</span></li>
-            <li><span data-pt>Em 6 idiomas</span><span data-en>In 6 languages</span></li>
-            <li><span data-pt>Funciona sem internet</span><span data-en>Works offline</span></li>
+            <li>No ads</li>
+            <li>No accounts</li>
+            <li>In 6 languages</li>
+            <li>Works offline</li>
           </ul>
           <div class="stores">
-            <a class="apple" href="https://apps.apple.com/app/winterlight/id6832132771" rel="noopener"><img src="img/appstore-en.svg" alt="Baixar na App Store / Download on the App Store"></a>
-            <a class="google" href="https://play.google.com/store/apps/details?id=com.g2g.winterlight" rel="noopener"><img data-pt src="img/play-pt.png" alt="Disponível no Google Play"><img data-en src="img/play-en.png" alt="Get it on Google Play"></a>
+            <a class="apple" href="https://apps.apple.com/app/winterlight/id6832132771" rel="noopener"><img src="img/appstore-en.svg" alt="Download on the App Store"></a>
+            <a class="google" href="https://play.google.com/store/apps/details?id=com.g2g.winterlight" rel="noopener"><img src="img/play-en.png" alt="Get it on Google Play"></a>
           </div>
         </div>
       </article>
@@ -128,18 +144,18 @@ footer a{color:var(--gold)}
         <div class="body">
           <div class="head">
             <img class="icon" src="img/bonecas-icon.png" alt="" width="76" height="76">
-            <div><h3><span data-pt>A Casa de Boneca dos Sonhos!</span><span data-en>All About the Dollhouse</span></h3><span class="age"><span data-pt>5 a 8 anos</span><span data-en>Ages 5 to 8</span></span></div>
+            <div><h3>All About the Dollhouse</h3><span class="age">Ages 5 to 8</span></div>
           </div>
-          <p><span data-pt>Uma casa de bonecas com dez brincadeiras: arrumar a mala, cuidar da bebê, salão de cabelo, cozinha, desfile, slime e festa. Cinco amigas para escolher.</span><span data-en>A dollhouse with ten games: pack the suitcase, care for the baby, hair salon, kitchen, fashion show, slime and a party. Five friends to choose from.</span></p>
+          <p>A dollhouse with ten games: pack the suitcase, care for the baby, hair salon, kitchen, fashion show, slime and a party. Five friends to choose from.</p>
           <ul class="facts">
-            <li><span data-pt>Sem anúncios</span><span data-en>No ads</span></li>
-            <li><span data-pt>Sem cadastro</span><span data-en>No accounts</span></li>
-            <li><span data-pt>Narração em 6 idiomas</span><span data-en>Narrated in 6 languages</span></li>
-            <li><span data-pt>Funciona sem internet</span><span data-en>Works offline</span></li>
+            <li>No ads</li>
+            <li>No accounts</li>
+            <li>Narrated in 6 languages</li>
+            <li>Works offline</li>
           </ul>
           <div class="stores">
-            <a class="apple" href="https://apps.apple.com/app/id6840799531" rel="noopener"><img src="img/appstore-en.svg" alt="Baixar na App Store / Download on the App Store"></a>
-            <a class="google" href="https://play.google.com/store/apps/details?id=com.ge2gether.bonecas" rel="noopener"><img data-pt src="img/play-pt.png" alt="Disponível no Google Play"><img data-en src="img/play-en.png" alt="Get it on Google Play"></a>
+            <a class="apple" href="https://apps.apple.com/app/id6840799531" rel="noopener"><img src="img/appstore-en.svg" alt="Download on the App Store"></a>
+            <a class="google" href="https://play.google.com/store/apps/details?id=com.ge2gether.bonecas" rel="noopener"><img src="img/play-en.png" alt="Get it on Google Play"></a>
           </div>
         </div>
       </article>
@@ -150,20 +166,20 @@ footer a{color:var(--gold)}
 
 <section>
   <div class="wrap">
-    <h2><span data-pt>Em construção</span><span data-en>Coming soon</span></h2>
-    <p class="sub"><span data-pt>Os próximos apps que estamos preparando.</span><span data-en>The next apps we are working on.</span></p>
+    <h2>Coming soon</h2>
+    <p class="sub">The next apps we are working on.</p>
     <div class="soon">
       <article class="tile flu">
-        <span class="badge"><span data-pt>Em breve</span><span data-en>Soon</span></span>
+        <span class="badge">Soon</span>
         <div class="em" aria-hidden="true">📖✨</div>
         <h3>Fluência</h3>
-        <p><span data-pt>Para quem está aprendendo a ler: a história está muda e coberta de névoa, e ganha vida quando a criança lê em voz alta.</span><span data-en>For early readers: the story is silent and covered in mist, and comes to life when the child reads it aloud.</span></p>
+        <p>For early readers: the story is silent and covered in mist, and comes to life when the child reads it aloud.</p>
       </article>
       <article class="tile ouv">
-        <span class="badge"><span data-pt>Em breve</span><span data-en>Soon</span></span>
+        <span class="badge">Soon</span>
         <div class="em" aria-hidden="true">👂🏠</div>
-        <h3><span data-pt>Brincar de Ouvir</span><span data-en>Play by Ear</span></h3>
-        <p><span data-pt>O celular dá a partida e a brincadeira acontece fora da tela: procuras pela casa e histórias calmas para a hora de dormir.</span><span data-en>The phone gets things started and the fun happens away from the screen: hunts around the house and calm bedtime stories.</span></p>
+        <h3>Play by Ear</h3>
+        <p>The phone gets things started and the fun happens away from the screen: hunts around the house and calm bedtime stories.</p>
       </article>
     </div>
   </div>
@@ -171,12 +187,12 @@ footer a{color:var(--gold)}
 
 <section>
   <div class="wrap">
-    <h2><span data-pt>Nosso jeito</span><span data-en>How we make them</span></h2>
+    <h2>How we make them</h2>
     <div class="promise">
-      <div><b>🚫</b><span data-pt>Sem anúncios</span><span data-en>No ads</span></div>
-      <div><b>🔒</b><span data-pt>Sem coleta de dados das crianças</span><span data-en>No data collected from children</span></div>
-      <div><b>🧒</b><span data-pt>Feitos para cada idade</span><span data-en>Made for each age</span></div>
-      <div><b>🌍</b><span data-pt>Em vários idiomas</span><span data-en>In several languages</span></div>
+      <div><b>🚫</b>No ads</div>
+      <div><b>🔒</b>No data collected from children</div>
+      <div><b>🧒</b>Made for each age</div>
+      <div><b>🌍</b>In several languages</div>
     </div>
   </div>
 </section>
@@ -187,16 +203,8 @@ footer a{color:var(--gold)}
     <p>G2G · Get 2 Gether · <a href="mailto:contato@ge2gether.app">contato@ge2gether.app</a></p>
   </div>
 </footer>
-
 <script>
-(function(){
-  var h=document.documentElement,b=document.querySelectorAll('.lang button');
-  function set(l){h.lang=l==='en'?'en':'pt-BR';for(var i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].dataset.set===l?'true':'false');}
-  var l=null;try{l=localStorage.getItem('g2g-lang')}catch(e){}
-  if(!l){l=String((navigator.languages&&navigator.languages[0])||navigator.language||'pt').toLowerCase().slice(0,2)==='pt'?'pt':'en'}
-  set(l);
-  for(var i=0;i<b.length;i++)b[i].addEventListener('click',function(){set(this.dataset.set);try{localStorage.setItem('g2g-lang',this.dataset.set)}catch(e){}});
-})();
+document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('g2g-lang',a.dataset.l)}catch(e){}})});
 </script>
 </body>
 </html>

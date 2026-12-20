@@ -119,6 +119,50 @@ T = {
     lang_label='Lingua'),
 }
 
+# oferta de lançamento da Casa de Boneca e textos do carrossel
+EXTRA = {
+'en': dict(promo_tag='Launch offer', promo_h='50% off All About the Dollhouse',
+  promo_txt='Your first subscription costs half: the first 3 months of the monthly plan, or the whole first year of the annual plan.',
+  promo_small='Until February 28, 2027, for each account’s first subscription. The store shows the price for your country.',
+  prev='Previous', next='Next', shot='Screenshot'),
+'pt': dict(promo_tag='Oferta de lançamento', promo_h='50% de desconto na Casa de Boneca dos Sonhos!',
+  promo_txt='A primeira assinatura sai pela metade do preço: os 3 primeiros meses no plano mensal ou o primeiro ano inteiro no plano anual.',
+  promo_small='Até 28 de fevereiro de 2027, só na primeira assinatura de cada conta. Preços no Brasil; em outros países, a loja mostra o valor local.',
+  prev='Anterior', next='Próxima', shot='Tela'),
+'es': dict(promo_tag='Oferta de lanzamiento', promo_h='50% de descuento en Todo sobre Muñecas',
+  promo_txt='La primera suscripción cuesta la mitad: los 3 primeros meses del plan mensual o todo el primer año del plan anual.',
+  promo_small='Hasta el 28 de febrero de 2027, solo en la primera suscripción de cada cuenta. La tienda muestra el precio de tu país.',
+  prev='Anterior', next='Siguiente', shot='Captura'),
+'fr': dict(promo_tag='Offre de lancement', promo_h='-50 % sur Tout sur les Poupées',
+  promo_txt='Le premier abonnement est à moitié prix : les 3 premiers mois de la formule mensuelle, ou toute la première année de la formule annuelle.',
+  promo_small='Jusqu’au 28 février 2027, pour le premier abonnement de chaque compte. La boutique affiche le prix de votre pays.',
+  prev='Précédent', next='Suivant', shot='Capture d’écran'),
+'de': dict(promo_tag='Einführungsangebot', promo_h='50 % Rabatt auf Alles über Puppen',
+  promo_txt='Das erste Abo kostet die Hälfte: die ersten 3 Monate im Monatsabo oder das ganze erste Jahr im Jahresabo.',
+  promo_small='Bis 28. Februar 2027, nur für das erste Abo jedes Kontos. Der Store zeigt den Preis für dein Land.',
+  prev='Zurück', next='Weiter', shot='Bildschirmfoto'),
+'it': dict(promo_tag='Offerta di lancio', promo_h='Sconto del 50% su Tutto sulle Bambole',
+  promo_txt='Il primo abbonamento costa la metà: i primi 3 mesi del piano mensile o tutto il primo anno del piano annuale.',
+  promo_small='Fino al 28 febbraio 2027, solo per il primo abbonamento di ogni account. Lo store mostra il prezzo del tuo paese.',
+  prev='Precedente', next='Successiva', shot='Schermata'),
+}
+for _l in T:
+    T[_l].update(EXTRA[_l])
+
+# preços só onde a moeda é certa (Brasil, nas duas lojas)
+PRECOS = {'pt': '<div class="prices"><div>Mensal<b>R$ 19,90</b>nos 3 primeiros meses · <s>R$ 39,90</s></div>'
+                '<div>Anual<b>R$ 119,90</b>no primeiro ano · <s>R$ 239,90</s></div></div>'}
+N_SHOTS = {'bonecas': 10, 'winterlight': 5}
+
+
+def carrossel(app, nome, classe):
+    """Capturas da App Store de cada idioma (img/<idioma>/<app>-NN.jpg)."""
+    imgs = ''.join('<img src="{R}img/{L}/%s-%02d.jpg" alt="%s · {shot} %d" loading="lazy">' % (app, i, nome, i)
+                   for i in range(1, N_SHOTS[app] + 1))
+    return ('<div class="car %s"><button class="prev" type="button" aria-label="{prev}">‹</button>'
+            '<div class="shots">%s</div><button class="next" type="button" aria-label="{next}">›</button></div>' % (classe, imgs))
+
+
 
 def url(l):
     return DOMINIO + '/' if l == 'en' else '%s/%s/' % (DOMINIO, l)
@@ -153,6 +197,9 @@ def render(l):
     langs = '\n    '.join('<a href="%s" data-l="%s" lang="%s"%s>%s</a>' % (
         href(l, x), x, HTML_LANG[x], ' aria-current="page"' if x == l else '', x.upper()) for x in LANGS)
     s = TEMPLATE
+    s = s.replace('{WL_SHOTS}', carrossel('winterlight', 'Winterlight', 'port'))
+    s = s.replace('{BO_SHOTS}', carrossel('bonecas', t['bo_name'], 'land'))
+    s = s.replace('{PROMO_PRICES}', PRECOS.get(l, ''))
     s = s.replace('{R}', r).replace('{REDIRECT}', REDIRECT if l == 'en' else '').replace('{SAVE}', SAVE)
     s = s.replace('{HTML_LANG}', HTML_LANG[l]).replace('{URL}', url(l)).replace('{ALTS}', alts)
     s = s.replace('{OG_LOCALE}', OG_LOCALE[l]).replace('{LANGS}', langs)

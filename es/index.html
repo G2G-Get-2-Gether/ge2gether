@@ -7,7 +7,7 @@
 <meta name="description" content="Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluência y Jugar a Escuchar. Sin anuncios.">
 <meta property="og:title" content="G2G · Get 2 Gether – Apps para niños">
 <meta property="og:description" content="Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluência y Jugar a Escuchar. Sin anuncios.">
-<meta property="og:image" content="https://ge2gether.app/img/bonecas.jpg">
+<meta property="og:image" content="https://ge2gether.app/img/es/bonecas-capa.jpg">
 <meta property="og:type" content="website"><meta property="og:url" content="https://ge2gether.app/es/"><meta property="og:locale" content="es_ES">
 <link rel="canonical" href="https://ge2gether.app/es/">
 <link rel="alternate" hreflang="en" href="https://ge2gether.app/">
@@ -50,9 +50,33 @@ h2{font:900 clamp(28px,4vw,40px)/1.1 'Nunito';text-align:center;margin:0}
 /* apps lançados */
 .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px;margin-top:32px}
 .card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 8px 0 #0000000d,0 16px 36px #1d234018;display:flex;flex-direction:column}
-.shot{aspect-ratio:16/9;object-fit:cover;width:100%}
-.shot.full{aspect-ratio:1200/514;margin:auto 0}
-.card:has(.full){background:linear-gradient(#bfe3ff,#fff 40%)}
+.cover{width:100%;height:auto;aspect-ratio:1024/500}
+/* carrossel das capturas */
+.car{position:relative;margin:20px -26px 0}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 26px;padding:4px 26px 10px;scrollbar-width:none}
+.shots::-webkit-scrollbar{display:none}
+.shots img{flex:none;scroll-snap-align:start;border-radius:14px;box-shadow:0 4px 14px #1d234026;background:#eee}
+.car.land img{width:86%;aspect-ratio:2868/1320}
+.car.port img{width:31%;aspect-ratio:1290/2796}
+.car button{position:absolute;top:calc(50% - 26px);width:40px;height:40px;border-radius:50%;border:0;background:#fffffff0;color:var(--ink);font:900 20px/1 'Nunito';box-shadow:0 3px 12px #0003;cursor:pointer;z-index:1}
+.car button:hover{background:var(--gold)}
+.car .prev{left:10px}.car .next{right:10px}
+.car button[disabled]{opacity:0;pointer-events:none}
+@media (hover:none){.car button{display:none}}
+/* oferta */
+.promo-sec{padding-top:44px}
+.promo{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 34px;padding:34px 40px;border-radius:30px;overflow:hidden;background:linear-gradient(135deg,#ff6fa5,#ff9a6b);color:#fff;box-shadow:0 10px 0 #0000000d,0 18px 40px #ff6fa555}
+.promo .pic{width:200px;height:200px;border-radius:44px;border:6px solid #fff;box-shadow:0 10px 30px #0003;transform:rotate(-4deg)}
+.ptxt{padding:0}
+.tagp{display:inline-block;font:900 14px/1 'Nunito';letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:#5a3a00;border-radius:999px;padding:9px 14px;box-shadow:0 4px 0 #a87400}
+.promo h2{text-align:left;color:#fff;margin-top:14px;font-size:clamp(28px,3.6vw,40px)}
+.promo p{margin:10px 0 0}
+.prices{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.prices div{background:#ffffff26;border:1px solid #ffffff66;border-radius:18px;padding:12px 16px;font-size:16px;line-height:1.35}
+.prices b{display:block;font:900 24px/1.1 'Nunito'}
+.prices s{opacity:.8}
+.promo .small{font-size:14px;opacity:.9;margin-top:14px}
+@media (max-width:760px){.promo{grid-template-columns:1fr;padding:28px 22px;text-align:center}.promo .pic{width:130px;height:130px;border-radius:30px;margin:0 auto 18px}.promo h2{text-align:center}.prices{justify-content:center}}
 .body{padding:22px 26px 28px;display:flex;flex-direction:column;flex:1}
 .head{display:flex;align-items:center;gap:16px}
 .icon{width:76px;height:76px;border-radius:18px;box-shadow:0 4px 14px #0003;flex:none;margin-top:-56px;border:4px solid #fff;background:#fff}
@@ -113,7 +137,7 @@ footer a{color:var(--gold)}
     <div class="apps">
 
       <article class="card">
-        <img class="shot" src="../img/winterlight.jpg" alt="" loading="lazy" width="1100" height="619">
+        <img class="cover" src="../img/winterlight-capa.jpg" alt="Winterlight" width="1024" height="500">
         <div class="body">
           <div class="head">
             <img class="icon" src="../img/winterlight-icon.png" alt="" width="76" height="76">
@@ -126,6 +150,7 @@ footer a{color:var(--gold)}
             <li>En 6 idiomas</li>
             <li>Funciona sin internet</li>
           </ul>
+          <div class="car port"><button class="prev" type="button" aria-label="Anterior">‹</button><div class="shots"><img src="../img/es/winterlight-01.jpg" alt="Winterlight · Captura 1" loading="lazy"><img src="../img/es/winterlight-02.jpg" alt="Winterlight · Captura 2" loading="lazy"><img src="../img/es/winterlight-03.jpg" alt="Winterlight · Captura 3" loading="lazy"><img src="../img/es/winterlight-04.jpg" alt="Winterlight · Captura 4" loading="lazy"><img src="../img/es/winterlight-05.jpg" alt="Winterlight · Captura 5" loading="lazy"></div><button class="next" type="button" aria-label="Siguiente">›</button></div>
           <div class="stores">
             <a class="apple" href="https://apps.apple.com/app/winterlight/id6832132771" rel="noopener"><img src="../img/appstore-en.svg" alt="Descargar en el App Store"></a>
             <a class="google" href="https://play.google.com/store/apps/details?id=com.g2g.winterlight" rel="noopener"><img src="../img/play-es.png" alt="Disponible en Google Play"></a>
@@ -134,7 +159,7 @@ footer a{color:var(--gold)}
       </article>
 
       <article class="card">
-        <img class="shot full" src="../img/bonecas.jpg" alt="" loading="lazy" width="1200" height="514">
+        <img class="cover" src="../img/es/bonecas-capa.jpg" alt="Todo sobre Muñecas" width="1024" height="500">
         <div class="body">
           <div class="head">
             <img class="icon" src="../img/bonecas-icon.png" alt="" width="76" height="76">
@@ -147,6 +172,7 @@ footer a{color:var(--gold)}
             <li>Narrado en 6 idiomas</li>
             <li>Funciona sin internet</li>
           </ul>
+          <div class="car land"><button class="prev" type="button" aria-label="Anterior">‹</button><div class="shots"><img src="../img/es/bonecas-01.jpg" alt="Todo sobre Muñecas · Captura 1" loading="lazy"><img src="../img/es/bonecas-02.jpg" alt="Todo sobre Muñecas · Captura 2" loading="lazy"><img src="../img/es/bonecas-03.jpg" alt="Todo sobre Muñecas · Captura 3" loading="lazy"><img src="../img/es/bonecas-04.jpg" alt="Todo sobre Muñecas · Captura 4" loading="lazy"><img src="../img/es/bonecas-05.jpg" alt="Todo sobre Muñecas · Captura 5" loading="lazy"><img src="../img/es/bonecas-06.jpg" alt="Todo sobre Muñecas · Captura 6" loading="lazy"><img src="../img/es/bonecas-07.jpg" alt="Todo sobre Muñecas · Captura 7" loading="lazy"><img src="../img/es/bonecas-08.jpg" alt="Todo sobre Muñecas · Captura 8" loading="lazy"><img src="../img/es/bonecas-09.jpg" alt="Todo sobre Muñecas · Captura 9" loading="lazy"><img src="../img/es/bonecas-10.jpg" alt="Todo sobre Muñecas · Captura 10" loading="lazy"></div><button class="next" type="button" aria-label="Siguiente">›</button></div>
           <div class="stores">
             <a class="apple" href="https://apps.apple.com/app/id6840799531" rel="noopener"><img src="../img/appstore-en.svg" alt="Descargar en el App Store"></a>
             <a class="google" href="https://play.google.com/store/apps/details?id=com.ge2gether.bonecas" rel="noopener"><img src="../img/play-es.png" alt="Disponible en Google Play"></a>
@@ -154,6 +180,21 @@ footer a{color:var(--gold)}
         </div>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<section class="promo-sec">
+  <div class="wrap">
+    <div class="promo">
+      <img class="pic" src="../img/bonecas-icon.png" alt="" loading="lazy" width="200" height="200">
+      <div class="ptxt">
+        <span class="tagp">Oferta de lanzamiento</span>
+        <h2>50% de descuento en Todo sobre Muñecas</h2>
+        <p>La primera suscripción cuesta la mitad: los 3 primeros meses del plan mensual o todo el primer año del plan anual.</p>
+        
+        <p class="small">Hasta el 28 de febrero de 2027, solo en la primera suscripción de cada cuenta. La tienda muestra el precio de tu país.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -197,6 +238,12 @@ footer a{color:var(--gold)}
     <p>G2G · Get 2 Gether · <a href="mailto:contato@ge2gether.app">contato@ge2gether.app</a></p>
   </div>
 </footer>
+<script>
+document.querySelectorAll('.car').forEach(function(c){var s=c.querySelector('.shots'),p=c.querySelector('.prev'),n=c.querySelector('.next');
+ function st(){p.disabled=s.scrollLeft<8;n.disabled=s.scrollLeft+s.clientWidth>s.scrollWidth-8}
+ function go(d){var i=s.querySelector('img');s.scrollBy({left:d*(i.getBoundingClientRect().width+12),behavior:'smooth'})}
+ p.addEventListener('click',function(){go(-1)});n.addEventListener('click',function(){go(1)});s.addEventListener('scroll',st,{passive:true});st()});
+</script>
 <script>
 document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('g2g-lang',a.dataset.l)}catch(e){}})});
 </script>

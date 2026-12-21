@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>G2G · Get 2 Gether – App per bambini</title>
-<meta name="description" content="App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluidità e Giocare ad Ascoltare. Senza pubblicità.">
+<meta name="description" content="App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Desenhar com Arte, Fluidità e Giocare ad Ascoltare. Senza pubblicità.">
 <meta property="og:title" content="G2G · Get 2 Gether – App per bambini">
-<meta property="og:description" content="App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluidità e Giocare ad Ascoltare. Senza pubblicità.">
+<meta property="og:description" content="App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Desenhar com Arte, Fluidità e Giocare ad Ascoltare. Senza pubblicità.">
 <meta property="og:image" content="https://ge2gether.app/img/it/bonecas-capa.jpg">
 <meta property="og:type" content="website"><meta property="og:url" content="https://ge2gether.app/it/"><meta property="og:locale" content="it_IT">
 <link rel="canonical" href="https://ge2gether.app/it/">
@@ -96,6 +96,18 @@ h3{font:900 26px/1.15 'Nunito';margin:0}
 /* o selo do Google vem com margem transparente: corta para ficar da mesma altura do da Apple */
 .stores .google{overflow:hidden;height:52px}
 .stores .google img{height:78px;width:auto;margin:-13px -11px}
+
+/* próximo lançamento */
+.nx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:0;margin-top:30px;border-radius:30px;overflow:hidden;background:linear-gradient(135deg,#fff1c4,#fbe3a0);box-shadow:0 10px 0 #0000000d,0 18px 40px #c9951f33}
+.nx .txt{padding:34px 36px}
+.nx .head .icon{margin-top:0}
+.nx .tagn{display:inline-block;font:900 14px/1 'Nunito';letter-spacing:.08em;text-transform:uppercase;background:var(--pink);color:#fff;border-radius:999px;padding:9px 14px;box-shadow:0 4px 0 #c43f74;margin-bottom:18px}
+.nx p{margin:14px 0 0}
+.nx .facts li{background:#ffffffa6}
+.nx .cta{display:inline-block;margin-top:20px;font:800 16px/1.2 'Nunito';background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px}
+.nx .cta small{display:block;font-weight:600;opacity:.8;font-size:13px;margin-top:3px}
+.nx .art{width:100%;height:100%;object-fit:cover;aspect-ratio:1200/630}
+@media (max-width:860px){.nx{grid-template-columns:1fr}.nx .art{order:-1;height:auto}.nx .txt{padding:26px 22px 30px}}
 
 /* em construção */
 .soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:30px}
@@ -207,6 +219,31 @@ footer a{color:var(--gold)}
         <p class="small">Fino al 28 febbraio 2027, solo per il primo abbonamento di ogni account. Lo store mostra il prezzo del tuo paese.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Prossimo lancio</h2>
+    <p class="sub">Quasi pronta: la stiamo già provando.</p>
+    <article class="nx">
+      <div class="txt">
+        <span class="tagn">Presto</span>
+        <div class="head">
+          <img class="icon" src="../img/desenhar-icon.png" alt="" width="76" height="76" loading="lazy">
+          <div><h3>Desenhar com Arte</h3><span class="age">Dai 3 anni</span></div>
+        </div>
+        <p>Scenari pronti, il bambino disegna il resto: 25 posti in 3D con tanto spazio libero, 22 strumenti da disegno e 104 adesivi. Gli strumenti cambiano con l’età del bambino.</p>
+        <ul class="facts">
+          <li>Senza pubblicità</li>
+          <li>Senza account</li>
+          <li>Narrato in 6 lingue</li>
+          <li>Funziona offline</li>
+        </ul>
+        <span class="cta">Presto su App Store<small>Per iPhone e iPad</small></span>
+      </div>
+      <img class="art" src="../img/desenhar-capa.jpg" alt="Tablet e telefono con una fattoria in 3D, pastelli e palloncini" width="1200" height="630" loading="lazy">
+    </article>
   </div>
 </section>
 

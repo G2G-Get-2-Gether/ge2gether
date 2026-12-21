@@ -25,7 +25,7 @@ T = {
     more='Learn more', country='Brazil',
     flu_name='Fluency',
     title='G2G · Get 2 Gether – Apps for kids',
-    desc='Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Fluency and Play by Ear. No ads.',
+    desc='Apps for kids by G2G · Get 2 Gether: Winterlight, All About the Dollhouse, Desenhar com Arte, Fluency and Play by Ear. No ads.',
     h1='Apps to play and learn',
     lead='Games and stories for children, with no ads and no rush. To play alone or together with a grown-up.',
     out='Out now', out_sub='Get them on iPhone, iPad or Android.',
@@ -43,7 +43,7 @@ T = {
     more='Saiba mais', country='Brasil',
     flu_name='Fluência',
     title='G2G · Get 2 Gether – Apps para crianças',
-    desc='Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Fluência e Brincar de Ouvir. Sem anúncios.',
+    desc='Apps para crianças feitos pela G2G · Get 2 Gether: Winterlight, A Casa de Boneca dos Sonhos!, Desenhar com Arte, Fluência e Brincar de Ouvir. Sem anúncios.',
     h1='Apps para brincar e aprender',
     lead='Jogos e histórias para crianças, sem anúncios e sem pressa. Para brincar sozinho ou junto com quem cuida.',
     out='Já nas lojas', out_sub='Baixe no iPhone, no iPad ou no Android.',
@@ -61,7 +61,7 @@ T = {
     more='Más información', country='Brasil',
     flu_name='Fluidez',
     title='G2G · Get 2 Gether – Apps para niños',
-    desc='Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Fluidez y Jugar a Escuchar. Sin anuncios.',
+    desc='Apps para niños de G2G · Get 2 Gether: Winterlight, Todo sobre Muñecas, Desenhar com Arte, Fluidez y Jugar a Escuchar. Sin anuncios.',
     h1='Apps para jugar y aprender',
     lead='Juegos e historias para niños, sin anuncios y sin prisa. Para jugar solos o junto a un adulto.',
     out='Ya disponibles', out_sub='Descárgalas en iPhone, iPad o Android.',
@@ -79,7 +79,7 @@ T = {
     more='En savoir plus', country='Brésil',
     flu_name='Fluence',
     title='G2G · Get 2 Gether – Applis pour enfants',
-    desc='Applis pour enfants par G2G · Get 2 Gether : Winterlight, Tout sur les Poupées, Fluence et Jouer à Écouter. Sans publicité.',
+    desc='Applis pour enfants par G2G · Get 2 Gether : Winterlight, Tout sur les Poupées, Desenhar com Arte, Fluence et Jouer à Écouter. Sans publicité.',
     h1='Des applis pour jouer et apprendre',
     lead='Des jeux et des histoires pour enfants, sans publicité et sans se presser. Pour jouer seul ou avec un adulte.',
     out='Déjà disponibles', out_sub="Sur iPhone, iPad ou Android.",
@@ -97,7 +97,7 @@ T = {
     more='Mehr erfahren', country='Brasilien',
     flu_name='Lesefluss',
     title='G2G · Get 2 Gether – Apps für Kinder',
-    desc='Apps für Kinder von G2G · Get 2 Gether: Winterlight, Alles über Puppen, Lesefluss und Spielen mit den Ohren. Ohne Werbung.',
+    desc='Apps für Kinder von G2G · Get 2 Gether: Winterlight, Alles über Puppen, Desenhar com Arte, Lesefluss und Spielen mit den Ohren. Ohne Werbung.',
     h1='Apps zum Spielen und Lernen',
     lead='Spiele und Geschichten für Kinder, ohne Werbung und ohne Zeitdruck. Allein oder zusammen mit einem Erwachsenen.',
     out='Jetzt erhältlich', out_sub='Für iPhone, iPad und Android.',
@@ -115,7 +115,7 @@ T = {
     more='Scopri di più', country='Brasile',
     flu_name='Fluidità',
     title='G2G · Get 2 Gether – App per bambini',
-    desc='App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Fluidità e Giocare ad Ascoltare. Senza pubblicità.',
+    desc='App per bambini di G2G · Get 2 Gether: Winterlight, Tutto sulle Bambole, Desenhar com Arte, Fluidità e Giocare ad Ascoltare. Senza pubblicità.',
     h1='App per giocare e imparare',
     lead='Giochi e storie per bambini, senza pubblicità e senza fretta. Da giocare da soli o insieme a un adulto.',
     out='Già disponibili', out_sub='Su iPhone, iPad o Android.',
@@ -160,6 +160,30 @@ EXTRA = {
 }
 for _l in T:
     T[_l].update(EXTRA[_l])
+
+# próximo lançamento: Desenhar com Arte (o nome fica igual em todos os idiomas)
+PROXIMO = {
+'en': dict(nx_h='Next launch', nx_sub='Almost ready: we are testing it now.', nx_age='Ages 3 and up',
+  nx_txt='Ready-made scenes, your child draws the rest: 25 places in 3D with plenty of empty space, 22 drawing tools and 104 stickers. The tools change with the child’s age.',
+  nx_cta='Coming soon to the App Store', nx_dev='For iPhone and iPad', nx_alt='A tablet and a phone showing a 3D farm, with crayons and balloons'),
+'pt': dict(nx_h='Próximo lançamento', nx_sub='Quase pronto: já estamos testando.', nx_age='A partir de 3 anos',
+  nx_txt='Cenários prontos, a criança desenha o resto: 25 lugares em 3D com bastante espaço livre, 22 ferramentas de desenho e 104 adesivos. As ferramentas mudam com a idade da criança.',
+  nx_cta='Em breve na App Store', nx_dev='Para iPhone e iPad', nx_alt='Tablet e celular mostrando uma fazenda em 3D, com gizes de cera e balões'),
+'es': dict(nx_h='Próximo lanzamiento', nx_sub='Casi lista: ya la estamos probando.', nx_age='Desde 3 años',
+  nx_txt='Escenarios listos, el niño dibuja el resto: 25 lugares en 3D con mucho espacio libre, 22 herramientas de dibujo y 104 pegatinas. Las herramientas cambian según la edad del niño.',
+  nx_cta='Próximamente en la App Store', nx_dev='Para iPhone y iPad', nx_alt='Tableta y móvil con una granja en 3D, crayones y globos'),
+'fr': dict(nx_h='Prochain lancement', nx_sub='Presque prête : nous la testons en ce moment.', nx_age='Dès 3 ans',
+  nx_txt="Des décors prêts, l’enfant dessine le reste : 25 lieux en 3D avec beaucoup d’espace libre, 22 outils de dessin et 104 autocollants. Les outils s’adaptent à l’âge de l’enfant.",
+  nx_cta="Bientôt sur l’App Store", nx_dev='Pour iPhone et iPad', nx_alt='Tablette et téléphone montrant une ferme en 3D, avec des craies et des ballons'),
+'de': dict(nx_h='Als Nächstes', nx_sub='Fast fertig: Wir testen sie gerade.', nx_age='Ab 3 Jahren',
+  nx_txt='Fertige Landschaften, dein Kind malt den Rest: 25 Orte in 3D mit viel freiem Platz, 22 Malwerkzeuge und 104 Sticker. Die Werkzeuge passen sich dem Alter des Kindes an.',
+  nx_cta='Bald im App Store', nx_dev='Für iPhone und iPad', nx_alt='Tablet und Handy mit einem Bauernhof in 3D, Wachsmalstiften und Luftballons'),
+'it': dict(nx_h='Prossimo lancio', nx_sub='Quasi pronta: la stiamo già provando.', nx_age='Dai 3 anni',
+  nx_txt="Scenari pronti, il bambino disegna il resto: 25 posti in 3D con tanto spazio libero, 22 strumenti da disegno e 104 adesivi. Gli strumenti cambiano con l’età del bambino.",
+  nx_cta='Presto su App Store', nx_dev='Per iPhone e iPad', nx_alt='Tablet e telefono con una fattoria in 3D, pastelli e palloncini'),
+}
+for _l in T:
+    T[_l].update(PROXIMO[_l])
 
 # preços só onde a moeda é certa (Brasil, nas duas lojas)
 PRECOS = {'pt': '<div class="prices"><div>Mensal<b>R$ 19,90</b>nos 3 primeiros meses · <s>R$ 39,90</s></div>'

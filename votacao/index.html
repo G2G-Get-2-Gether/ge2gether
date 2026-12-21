@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votação da prévia G2G</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon-32.png">
+<meta property="og:title" content="Votação: qual prévia do site G2G você prefere?">
+<meta property="og:image" content="https://ge2gether.app/votacao/img/00.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15121c);--ink:light-dark(#1d1a24,#f4f1f8);--mut:light-dark(#625c6e,#b5aec2);--card:light-dark(#fff,#211d2b);--line:light-dark(#ece7f2,#332d40);--pink:#FF4F8B;--yel:#FFC72C;--blue:#2FA4FF;--soft:light-dark(#fff4f8,#2a1d27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.logo{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0}
+header{background:var(--pink);color:#fff;padding:28px 16px 30px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+.logo{font-size:44px;font-weight:700;letter-spacing:1px;background:#fff;display:inline-block;padding:2px 14px 4px;border-radius:14px;margin-bottom:14px}
+.logo b:nth-child(1){color:var(--pink)}.logo b:nth-child(2){color:var(--yel)}.logo b:nth-child(3){color:var(--blue)}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700}
+header p{margin:10px 0 0;font-size:17px;max-width:62ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--yel);color:#1d1a24;font-weight:800}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 16px}
+.bar input{font:600 16px Nunito,sans-serif;min-height:40px;border-radius:10px;border:2px solid #1d1a24;padding:0 10px;width:170px;background:#fff;color:#1d1a24}
+.bar .dots{display:flex;gap:6px}
+.dot{width:34px;height:34px;border-radius:50%;border:3px dashed #1d1a24;display:grid;place-items:center;font:700 15px Fredoka,sans-serif}
+.dot.on{border-style:solid;background:#fff;cursor:pointer}
+#status{font-weight:600;font-size:15px}
+#placar{padding:26px 0 8px}
+#placar h2,.grade h2{font-size:30px;margin-bottom:12px}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center}
+.row img{width:96px;border-radius:8px;display:block}
+.track{background:var(--line);border-radius:99px;height:26px;overflow:hidden}
+.fill{height:100%;background:var(--blue);border-radius:99px;min-width:4px;transition:width .4s}
+.row:first-child .fill{background:var(--pink)}
+.row .n{font:700 20px Fredoka,sans-serif;min-width:2ch;text-align:end}
+.row .t{font-weight:800;font-size:15px;margin-bottom:3px}
+.who{font-size:13px;color:var(--mut)}
+.vazio{color:var(--mut)}
+.grade{padding:24px 0 60px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card.sel{border-color:var(--pink);box-shadow:0 0 0 3px var(--pink)}
+.card img{width:100%;aspect-ratio:1200/630;display:block;cursor:zoom-in;background:var(--line)}
+.info{display:flex;gap:10px;align-items:center;padding:12px 14px}
+.num{font:700 22px Fredoka,sans-serif;color:var(--blue);min-width:2ch}
+.nm{flex:1;font-weight:800;line-height:1.2}
+.nm small{display:block;font-weight:600;color:var(--mut);font-size:13px;margin-top:2px}
+button{font:800 15px Nunito,sans-serif;border:0;border-radius:99px;min-height:44px;padding:0 18px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.vote{background:var(--soft);color:var(--pink);border:2px solid var(--pink)}
+.sel .vote{background:var(--pink);color:#fff}
+.vote:disabled{opacity:.4;cursor:not-allowed}
+.nota{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.nota input{flex:1 1 260px;font:16px Nunito,sans-serif;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.nota button{background:var(--blue);color:#fff}
+.notas{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.notas li{background:var(--soft);border-radius:12px;padding:8px 12px;font-size:15px}
+.notas b{margin-inline-end:6px}
+#zoom{position:fixed;inset:0;background:#000d;display:none;place-items:center;z-index:9;padding:16px;cursor:zoom-out}
+#zoom.on{display:grid}
+#zoom img{max-width:100%;max-height:90vh;border-radius:10px}
+#zoom p{color:#fff;font:700 20px Fredoka,sans-serif;text-align:center;margin:12px 0 0}
+footer{background:var(--blue);color:#fff;padding:18px 16px;text-align:center;font-weight:600}
+@media(max-width:600px){.row{grid-template-columns:72px minmax(0,1fr) auto}.row img{width:72px}.logo{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo"><b>G</b><b>2</b><b>G</b></div>
+  <h1>Qual prévia do site você prefere?</h1>
+  <p>Esta é a imagem que aparece quando alguém manda o link do ge2gether.app no WhatsApp ou em outras redes. Toque em até 3 favoritas (a primeira que você tocar vale mais). Toque na imagem para ver grande.</p>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <label for="nome">Seu nome:</label>
+  <input id="nome" maxlength="40" autocomplete="given-name" placeholder="Digite para votar">
+  <span>Escolhas:</span>
+  <div class="dots" id="dots"></div>
+  <span id="status">Carregando os votos…</span>
+</div></div>
+
+<main class="wrap">
+  <section id="placar">
+    <h2>Placar</h2>
+    <div class="rows" id="rows"><p class="vazio">Ninguém votou ainda. Seja a primeira pessoa!</p></div>
+    <form class="nota" id="fnota">
+      <input id="nota" maxlength="200" placeholder="Um comentário (opcional): ex. gostei da 10, mas com o fundo da 4" aria-label="Comentário">
+      <button type="submit">Enviar comentário</button>
+    </form>
+    <ul class="notas" id="notas"></ul>
+  </section>
+
+  <section class="grade">
+    <h2>As 20 opções</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+</main>
+
+<footer>G2G · Get 2 Gether. Votação aberta a quem tem o link. Peso dos votos: 1ª escolha 3 pontos, 2ª 2 pontos, 3ª 1 ponto.</footer>
+
+<div id="zoom" role="dialog" aria-label="Imagem ampliada"><div><img alt=""><p></p></div></div>
+
+<script>
+{
+const OPS=[
+ ['Fundo escuro, letras coloridas','O logo grande sobre fundo escuro'],
+ ['Branco com frase','Logo colorido e frase sobre apps'],
+ ['Confete','Logo no meio de confetes'],
+ ['Listras arco-íris','Faixas coloridas atrás do logo'],
+ ['Degradê do site com ícones','Cores do site e ícones dos apps'],
+ ['Logo e 4 ícones','O logo e os quatro apps'],
+ ['Metade bonecas','Logo de um lado, capa do jogo do outro'],
+ ['Mosaico desfocado','Telas dos jogos ao fundo'],
+ ['Mosaico em cartão','Telas dos jogos com cartão do logo'],
+ ['Amigos no céu','Meninas e meninos com o logo'],
+ ['Leque de telas','Celulares em leque'],
+ ['Painéis de cor','Blocos de cor lisa'],
+ ['Polaroides','Fotos dos jogos presas'],
+ ['Noite e dia','Winterlight e a Casa de Bonecas'],
+ ['Brinquedos (IA)','Ilustração de brinquedos'],
+ ['Quarto (IA)','Quarto infantil ilustrado'],
+ ['Colagem de papel (IA)','Recortes de papel coloridos'],
+ ['Amigos e vila (IA)','Crianças numa vila colorida'],
+ ['Colinas arco-íris (IA)','Paisagem com arco-íris'],
+ ['Celular e tablet (IA)','Os apps em celular e tablet']
+];
+const pad=i=>String(i).padStart(2,'0');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const API='https://votos.ge2gether.app/api/previa';
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let me=ls.get('g2g-voto-id');
+if(!me){me=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(36).padStart(2,'0')).join('').replace(/[^a-z0-9]/gi,'').slice(0,24);ls.set('g2g-voto-id',me)}
+let picks=[],nota='',all=[],loaded=false,ok=true;
+$('nome').value=ls.get('g2g-voto-nome')||'';
+$('cards').innerHTML=OPS.map(([t,s],i)=>`<article class="card" id="c${i+1}">
+ <img src="img/${pad(i+1)}.jpg" alt="Opção ${i+1}: ${t}" loading="lazy" data-i="${i+1}">
+ <div class="info"><span class="num">${i+1}</span><span class="nm">${t}<small>${s}</small></span>
+ <button class="vote" data-i="${i+1}" aria-pressed="false">Escolher</button></div></article>`).join('');
+
+function drawMine(){
+  $('dots').innerHTML=[0,1,2].map(k=>picks[k]?`<button class="dot on" data-i="${picks[k]}" title="Tirar a ${picks[k]}">${picks[k]}</button>`:`<span class="dot"></span>`).join('');
+  document.querySelectorAll('.card').forEach((c,i)=>{
+    const on=picks.includes(i+1),b=c.querySelector('.vote'),k=picks.indexOf(i+1);
+    c.classList.toggle('sel',on);b.setAttribute('aria-pressed',on);
+    b.textContent=on?['1ª escolha','2ª escolha','3ª escolha'][k]:'Escolher';
+    b.disabled=!ok||(!on&&picks.length>=3);
+  });
+}
+
+function drawAll(){
+  const pts={},who={};
+  all.forEach(v=>(v.picks||[]).slice(0,3).forEach((p,k)=>{pts[p]=(pts[p]||0)+3-k;(who[p]=who[p]||[]).push(v)}));
+  const nm=v=>v.eu?'Você':(v.nome||'Alguém');
+  const rank=Object.keys(pts).map(Number).sort((a,b)=>pts[b]-pts[a]||a-b);
+  const max=pts[rank[0]]||1;
+  $('rows').innerHTML=rank.length?rank.map(i=>`<div class="row"><img src="img/${pad(i)}.jpg" alt="" data-i="${i}">
+   <div><div class="t">${i}. ${OPS[i-1][0]}</div><div class="track"><div class="fill" style="width:${pts[i]/max*100}%"></div></div>
+   <div class="who">${esc(who[i].map(nm).join(', '))}</div></div><span class="n" title="pontos">${pts[i]}</span></div>`).join('')
+   :'<p class="vazio">Ninguém votou ainda. Seja a primeira pessoa!</p>';
+  const ns=all.filter(v=>v.nota);
+  $('notas').innerHTML=ns.map(v=>`<li><b>${esc(nm(v))}:</b>${esc(v.nota)}</li>`).join('');
+  const n=all.filter(v=>(v.picks||[]).length).length;
+  $('status').textContent=ok?(n?`${n} ${n>1?'pessoas votaram':'pessoa votou'}. ${picks.length<3?'Toque em “Escolher”.':'Pronto! Toque de novo para trocar.'}`:'Toque em “Escolher” nas suas favoritas.'):$('status').textContent;
+}
+
+let fila=Promise.resolve();
+function save(){
+  const nome=$('nome').value.trim();
+  if(!nome){$('status').textContent='Escreva seu nome lá em cima para o voto valer.';$('nome').focus();return}
+  ls.set('g2g-voto-nome',nome);
+  $('status').textContent='Salvando…';
+  const corpo=JSON.stringify({id:me,nome,picks,nota});
+  fila=fila.then(()=>fetch(API,{method:'PUT',headers:{'Content-Type':'application/json'},body:corpo}))
+   .then(r=>{if(!r.ok)throw 0;return carregar()})
+   .catch(()=>{$('status').textContent='Não consegui salvar. Confira a internet e toque de novo.'});
+}
+async function carregar(){
+  try{
+    const r=await fetch(API+'?id='+encodeURIComponent(me),{cache:'no-store'});
+    if(!r.ok)throw 0;
+    all=(await r.json()).votos||[];
+    if(!loaded){const m=all.find(v=>v.eu);if(m){picks=[...(m.picks||[])];nota=m.nota||''}}
+    loaded=ok=true;drawMine();drawAll();
+  }catch(e){if(!loaded)$('status').textContent='Não consegui carregar os votos. Recarregue a página.'}
+}
+function toggle(i){
+  if(!loaded)return;
+  const k=picks.indexOf(i);
+  if(k>=0)picks.splice(k,1);else if(picks.length<3)picks.push(i);else return;
+  drawMine();save();
+}
+
+document.addEventListener('click',e=>{
+  const v=e.target.closest('.vote,.dot.on');
+  if(v){toggle(+v.dataset.i);return}
+  const im=e.target.closest('img[data-i]');
+  if(im){const i=+im.dataset.i,z=$('zoom');z.querySelector('img').src=`img/${pad(i)}.jpg`;z.querySelector('p').textContent=`${i}. ${OPS[i-1][0]}`;z.classList.add('on');return}
+  if(e.target.closest('#zoom'))$('zoom').classList.remove('on');
+});
+addEventListener('keydown',e=>{if(e.key==='Escape')$('zoom').classList.remove('on')});
+$('fnota').addEventListener('submit',e=>{e.preventDefault();nota=$('nota').value.trim().slice(0,200);save();$('nota').value=''});
+
+$('nome').addEventListener('change',()=>{if(picks.length||nota)save();else ls.set('g2g-voto-nome',$('nome').value.trim())});
+drawMine();carregar();
+setInterval(()=>{if(!document.hidden)carregar()},15000);
+}
+</script>
+</body>
+</html>

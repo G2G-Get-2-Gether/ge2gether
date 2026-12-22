@@ -164,22 +164,22 @@ for _l in T:
 # próximo lançamento: Desenhar com Arte (o nome fica igual em todos os idiomas)
 PROXIMO = {
 'en': dict(nx_h='Next launch', nx_sub='Almost ready: we are testing it now.', nx_age='Ages 3 and up',
-  nx_txt='Ready-made scenes, your child draws the rest: 35 places in 3D with plenty of empty space, 22 drawing tools and 254 stickers. The tools change with the child’s age.',
+  nx_txt='Ready-made scenes, your child draws the rest: 35 places in 3D with plenty of empty space, 22 drawing tools and 254 stickers. The tools change with the child’s age. Every scene also comes as a coloring page to print on A4 or Letter.',
   nx_cta='Coming soon to the App Store', nx_dev='For iPhone and iPad', nx_alt='A tablet and a phone showing a 3D farm, with crayons and balloons'),
 'pt': dict(nx_h='Próximo lançamento', nx_sub='Quase pronto: já estamos testando.', nx_age='A partir de 3 anos',
-  nx_txt='Cenários prontos, a criança desenha o resto: 35 lugares em 3D com bastante espaço livre, 22 ferramentas de desenho e 254 adesivos. As ferramentas mudam com a idade da criança.',
+  nx_txt='Cenários prontos, a criança desenha o resto: 35 lugares em 3D com bastante espaço livre, 22 ferramentas de desenho e 254 adesivos. As ferramentas mudam com a idade da criança. Cada cenário também vira página para colorir, para imprimir em A4 ou Carta.',
   nx_cta='Em breve na App Store', nx_dev='Para iPhone e iPad', nx_alt='Tablet e celular mostrando uma fazenda em 3D, com gizes de cera e balões'),
 'es': dict(nx_h='Próximo lanzamiento', nx_sub='Casi lista: ya la estamos probando.', nx_age='Desde 3 años',
-  nx_txt='Escenarios listos, el niño dibuja el resto: 35 lugares en 3D con mucho espacio libre, 22 herramientas de dibujo y 254 pegatinas. Las herramientas cambian según la edad del niño.',
+  nx_txt='Escenarios listos, el niño dibuja el resto: 35 lugares en 3D con mucho espacio libre, 22 herramientas de dibujo y 254 pegatinas. Las herramientas cambian según la edad del niño. Cada escenario es también una página para colorear que se imprime en A4 o Carta.',
   nx_cta='Próximamente en la App Store', nx_dev='Para iPhone y iPad', nx_alt='Tableta y móvil con una granja en 3D, crayones y globos'),
 'fr': dict(nx_h='Prochain lancement', nx_sub='Presque prête : nous la testons en ce moment.', nx_age='Dès 3 ans',
-  nx_txt="Des décors prêts, l’enfant dessine le reste : 35 lieux en 3D avec beaucoup d’espace libre, 22 outils de dessin et 254 autocollants. Les outils s’adaptent à l’âge de l’enfant.",
+  nx_txt="Des décors prêts, l’enfant dessine le reste : 35 lieux en 3D avec beaucoup d’espace libre, 22 outils de dessin et 254 autocollants. Les outils s’adaptent à l’âge de l’enfant. Chaque décor existe aussi en coloriage à imprimer, en A4 ou Lettre.",
   nx_cta="Bientôt sur l’App Store", nx_dev='Pour iPhone et iPad', nx_alt='Tablette et téléphone montrant une ferme en 3D, avec des craies et des ballons'),
 'de': dict(nx_h='Als Nächstes', nx_sub='Fast fertig: Wir testen sie gerade.', nx_age='Ab 3 Jahren',
-  nx_txt='Fertige Landschaften, dein Kind malt den Rest: 35 Orte in 3D mit viel freiem Platz, 22 Malwerkzeuge und 254 Sticker. Die Werkzeuge passen sich dem Alter des Kindes an.',
+  nx_txt='Fertige Landschaften, dein Kind malt den Rest: 35 Orte in 3D mit viel freiem Platz, 22 Malwerkzeuge und 254 Sticker. Die Werkzeuge passen sich dem Alter des Kindes an. Jede Landschaft gibt es auch als Ausmalbild zum Ausdrucken, in A4 oder Letter.',
   nx_cta='Bald im App Store', nx_dev='Für iPhone und iPad', nx_alt='Tablet und Handy mit einem Bauernhof in 3D, Wachsmalstiften und Luftballons'),
 'it': dict(nx_h='Prossimo lancio', nx_sub='Quasi pronta: la stiamo già provando.', nx_age='Dai 3 anni',
-  nx_txt="Scenari pronti, il bambino disegna il resto: 35 posti in 3D con tanto spazio libero, 22 strumenti da disegno e 254 adesivi. Gli strumenti cambiano con l’età del bambino.",
+  nx_txt="Scenari pronti, il bambino disegna il resto: 35 posti in 3D con tanto spazio libero, 22 strumenti da disegno e 254 adesivi. Gli strumenti cambiano con l’età del bambino. Ogni scenario è anche una pagina da colorare da stampare, in A4 o Lettera.",
   nx_cta='Presto su App Store', nx_dev='Per iPhone e iPad', nx_alt='Tablet e telefono con una fattoria in 3D, pastelli e palloncini'),
 }
 for _l in T:

@@ -14,7 +14,7 @@
 <meta property="og:type" content="website"><meta property="og:url" content="{URL}"><meta property="og:locale" content="{OG_LOCALE}">
 <link rel="canonical" href="{URL}">
 {ALTS}
-<meta name="theme-color" content="#1d2340">
+<meta name="theme-color" content="#f2ede5">
 <link rel="icon" type="image/png" sizes="32x32" href="{R}img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{R}img/favicon-192.png">
 <link rel="apple-touch-icon" href="{R}img/apple-touch-icon.png">
@@ -27,18 +27,30 @@ img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
 
-/* topo */
+/* topo: colagem de papel montada a partir da arte da prévia do site (img/g2g-previa.jpg), com o logo
+   G2G traçado dela (img/g2g-logo.svg). Computador: um pedaço da arte preso em cada lateral, na altura
+   toda do topo, e o meio livre para o logo e o título; em telas mais estreitas os pedaços saem um pouco
+   pelas bordas. Tablet e celular: faixas de arte em cima e embaixo, o texto no meio. */
 .lang{position:absolute;top:16px;right:18px;z-index:2;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;max-width:calc(100% - 36px)}
-.lang a{font:800 14px/1 'Nunito';color:#fff;text-decoration:none;background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:8px 11px}
-.lang a:hover,.lang a:focus-visible{background:#ffffff40}
+.lang a{font:800 14px/1 'Nunito';color:var(--ink);text-decoration:none;background:#ffffffc7;border:1px solid #1d234026;border-radius:999px;padding:8px 11px}
+.lang a:hover,.lang a:focus-visible{background:#fff}
 .lang a[aria-current]{background:var(--gold);color:#5a3a00;border-color:var(--gold)}
-@media (max-width:600px){.lang{position:relative;top:auto;right:auto;justify-content:center;margin:-40px auto 22px;max-width:none}}
-header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:64px 0 96px;background:linear-gradient(160deg,#2a1f6b 0%,#4b3bb0 45%,#ff6fa5 100%)}
-header:before{content:"";position:absolute;inset:0;background:radial-gradient(3px 3px at 40px 50px,#fff9,transparent),radial-gradient(2px 2px at 150px 120px,#fff8,transparent),radial-gradient(3px 3px at 260px 40px,#fff7,transparent),radial-gradient(2px 2px at 330px 170px,#fff9,transparent);background-size:380px 220px;opacity:.8}
-header .wrap{position:relative}
-.brand{display:inline-block;font:900 15px/1 'Nunito';letter-spacing:.18em;text-transform:uppercase;background:#ffffff26;border:1px solid #ffffff55;border-radius:999px;padding:9px 16px}
-h1{font:900 clamp(40px,7vw,72px)/1.05 'Nunito';margin:22px 0 0;text-shadow:0 4px 24px #0004}
-.lead{max-width:680px;margin:16px auto 0;font-size:clamp(19px,2.4vw,23px);opacity:.95}
+@media (max-width:600px){.lang{position:relative;top:auto;right:auto;justify-content:center;margin:-40px auto max(22px,calc(33.3vw - 60px));max-width:none}}
+header{--lado:min(0px,calc((100vw - 1240px) / 2));position:relative;overflow:hidden;text-align:center;color:var(--ink);min-height:clamp(540px,36vw,720px);display:flex;flex-direction:column;justify-content:center;padding:44px 0 92px;background:url({R}img/topo-esquerda.jpg) left var(--lado) center/auto 100% no-repeat,url({R}img/topo-direita.jpg) right var(--lado) center/auto 100% no-repeat,url({R}img/papel.jpg) center/300px,#f2ede5}
+header .wrap{position:relative;width:100%}
+.logo{display:block;width:clamp(220px,23.6vw,420px);height:auto;margin:0 auto}
+h1{font:900 clamp(36px,4.2vw,66px)/1.08 'Nunito';margin:18px auto 0;max-width:min(44vw,760px);text-wrap:balance;text-shadow:0 0 18px #f2ede5,0 0 6px #f2ede5}
+.lead{max-width:min(40vw,680px);margin:14px auto 0;font-size:clamp(18px,1.6vw,24px);text-shadow:0 0 12px #f2ede5,0 0 4px #f2ede5}
+@media (max-width:999px){
+  header{display:block;min-height:0;padding:calc(21.8vw - 10px) 0 calc(28.7vw - 16px);background:url({R}img/topo-tablet-cima.jpg) center top/100% auto no-repeat,url({R}img/topo-tablet-baixo.jpg) center bottom/100% auto no-repeat,url({R}img/papel.jpg) center/200px,#f2ede5}
+  .logo{width:clamp(200px,30vw,280px)}
+  h1{font-size:clamp(32px,6vw,52px);max-width:none}
+  .lead{max-width:600px;font-size:clamp(18px,2.4vw,21px)}
+}
+@media (max-width:600px){
+  header{padding:64px 0 calc(43.3vw - 8px);background:url({R}img/topo-celular-cima.jpg) center top/100% auto no-repeat,url({R}img/topo-celular-baixo.jpg) center bottom/100% auto no-repeat,url({R}img/papel.jpg) center/150px,#f2ede5}
+  .logo{width:min(62vw,250px)}
+}
 .wave{display:block;width:100%;height:60px;margin-top:-59px;position:relative}
 
 /* seções */
@@ -137,7 +149,7 @@ footer a{color:var(--gold)}
     {LANGS}
   </nav>
   <div class="wrap">
-    <span class="brand">G2G · Get 2 Gether</span>
+    <img class="logo" src="{R}img/g2g-logo.svg" width="488" height="237" alt="G2G · Get 2 Gether">
     <h1>{h1}</h1>
     <p class="lead">{lead}</p>
   </div>

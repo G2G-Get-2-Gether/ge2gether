@@ -311,6 +311,26 @@ html:()=>`<div class="d">${perfil()}<div class="abas"><a class="on">☀︎ Brinc
 <div class="cc c3"><img src="${A('estrela-capa')}"><div></div></div><div class="cc c2"><img src="${A('sininho-capa')}"><div></div></div>
 <div class="cc"><img src="${A('inventar-capa')}"><div><b>Inventar a nossa brincadeira</b><br><span>A criança inventa, o app cria as pistas</span></div></div></div><div class="pts"><i class="on"></i><i></i><i></i></div></div>`};
 
+/* 21. Meio a meio com o perfil em vidro por cima da arte */
+D[21]={css:D[1].css.replace('.d .perfil{background:var(--creme)}','')+`
+.d{position:relative}.d .perfil{position:absolute;top:10px;left:10px;right:10px;border-radius:22px;background:#141a2c55;backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px) saturate(1.1);border:1px solid #ffffff30;color:#fff;text-shadow:0 1px 6px #0006}
+.d .perfil .eng{background:#ffffff30}
+@media(min-width:900px){.d .perfil{left:50%;right:auto;transform:translateX(-50%);width:420px;top:16px}}`,
+html:()=>D[1].html().replace(perfil(),perfil('clara'))};
+
+/* 22. Meio a meio com o perfil solto, só uma sombra suave no alto */
+D[22]={css:D[1].css.replace('.d .perfil{background:var(--creme)}','')+`
+.d{position:relative}.d .perfil{position:absolute;top:0;left:0;right:0;padding-bottom:40px;background:linear-gradient(#000a,#0000);color:#fff}
+.d .perfil .eng{background:#ffffff26}`,
+html:()=>D[1].html().replace(perfil(),perfil('clara'))};
+
+/* 23. Diagonal com o perfil em vidro */
+D[23]={css:D[2].css+`
+.d .perfil{top:10px;left:10px;right:10px;border-radius:22px;background:#141a2c55;backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px) saturate(1.1);border:1px solid #ffffff30;text-shadow:0 1px 6px #0006}
+.d .ta{top:96px}
+@media(min-width:900px){.d .perfil{left:50%;right:auto;transform:translateX(-50%);width:420px;top:16px}}`,
+html:()=>D[2].html()};
+
 const n=+(new URLSearchParams(location.search).get('d')||1);
 document.getElementById('css').textContent=D[n].css;
 document.getElementById('app').innerHTML=D[n].html();

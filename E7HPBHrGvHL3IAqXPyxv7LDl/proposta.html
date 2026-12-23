@@ -342,6 +342,19 @@ D[25]={css:D[2].css+`
 .d .perfil{background:linear-gradient(#141a2c88,#141a2c33);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid #ffffff22;color:#fff;text-shadow:0 1px 5px #0007}`,
 html:()=>D[2].html()};
 
+D[26]={css:D[1].css.replace('.d .perfil{background:var(--creme)}','')+`
+.d{position:relative}.d .perfil{position:absolute;top:0;left:0;right:0;background:rgb(253 243 226 / 75%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-bottom:1px solid #ffffff55;color:var(--tinta)}`,html:()=>D[1].html()};
+D[27]={css:D[1].css.replace('.d .perfil{background:var(--creme)}','')+`
+.d{position:relative}.d .perfil{position:absolute;top:0;left:0;right:0;background:rgb(253 243 226 / 55%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-bottom:1px solid #ffffff55;color:var(--tinta)}`,html:()=>D[1].html()};
+D[28]={css:D[1].css.replace('.d .perfil{background:var(--creme)}','')+`
+.d{position:relative}.d .perfil{position:absolute;top:0;left:0;right:0;background:rgb(253 243 226 / 35%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-bottom:1px solid #ffffff55;color:var(--tinta)}`,html:()=>D[1].html()};
+D[29]={css:D[2].css+`
+.d .perfil{background:rgb(253 243 226 / 75%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-bottom:1px solid #ffffff55;color:var(--tinta)}`,html:()=>D[2].html().replace(perfil('clara'),perfil())};
+D[30]={css:D[2].css+`
+.d .perfil{background:rgb(253 243 226 / 55%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-bottom:1px solid #ffffff55;color:var(--tinta)}`,html:()=>D[2].html().replace(perfil('clara'),perfil())};
+D[31]={css:D[2].css+`
+.d .perfil{background:rgb(253 243 226 / 35%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border-bottom:1px solid #ffffff55;color:var(--tinta)}`,html:()=>D[2].html().replace(perfil('clara'),perfil())};
+
 const n=+(new URLSearchParams(location.search).get('d')||1);
 document.getElementById('css').textContent=D[n].css;
 document.getElementById('app').innerHTML=D[n].html();

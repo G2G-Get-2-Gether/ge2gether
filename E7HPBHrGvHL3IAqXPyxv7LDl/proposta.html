@@ -331,6 +331,17 @@ D[23]={css:D[2].css+`
 @media(min-width:900px){.d .perfil{left:50%;right:auto;transform:translateX(-50%);width:420px;top:16px}}`,
 html:()=>D[2].html()};
 
+/* 24. Meio a meio, sombreamento entre o vidro (21) e o solto (22), faixa de ponta a ponta */
+D[24]={css:D[1].css.replace('.d .perfil{background:var(--creme)}','')+`
+.d{position:relative}.d .perfil{position:absolute;top:0;left:0;right:0;background:linear-gradient(#141a2c88,#141a2c33);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid #ffffff22;color:#fff;text-shadow:0 1px 5px #0007}
+.d .perfil .eng{background:#ffffff2a}`,
+html:()=>D[1].html().replace(perfil(),perfil('clara'))};
+
+/* 25. Diagonal com o mesmo sombreamento intermediário */
+D[25]={css:D[2].css+`
+.d .perfil{background:linear-gradient(#141a2c88,#141a2c33);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid #ffffff22;color:#fff;text-shadow:0 1px 5px #0007}`,
+html:()=>D[2].html()};
+
 const n=+(new URLSearchParams(location.search).get('d')||1);
 document.getElementById('css').textContent=D[n].css;
 document.getElementById('app').innerHTML=D[n].html();

@@ -116,12 +116,16 @@ h3{font:900 26px/1.15 'Nunito';margin:0}
 .nx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:0;margin-top:30px;border-radius:30px;overflow:hidden;background:linear-gradient(135deg,#fff1c4,#fbe3a0);box-shadow:0 10px 0 #0000000d,0 18px 40px #c9951f33}
 .nx .txt{padding:34px 36px}
 .nx .head .icon{margin-top:0}
+/* nos cartões das lojas o ícone sobe sobre a imagem sempre do mesmo jeito, com título de 1 ou 2 linhas */
+.card .head{align-items:flex-start}.card .head .icon{margin-top:-44px}.card .head>div{padding-top:6px}
 .nx .tagn{display:inline-block;font:900 14px/1 'Nunito';letter-spacing:.08em;text-transform:uppercase;background:var(--pink);color:#fff;border-radius:999px;padding:9px 14px;box-shadow:0 4px 0 #c43f74;margin-bottom:18px}
 .nx p{margin:14px 0 0}
 .nx .facts li{background:#ffffffa6}
 .nx .cta{display:inline-block;margin-top:20px;font:800 16px/1.2 'Nunito';background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px}
 .nx .cta small{display:block;font-weight:600;opacity:.8;font-size:13px;margin-top:3px}
 .nx .art{width:100%;height:100%;object-fit:cover;aspect-ratio:1200/630}
+.nx+.nx{margin-top:26px}
+.nx.ouv{background:linear-gradient(135deg,#e2f4ec,#b9e4d2);box-shadow:0 10px 0 #0000000d,0 18px 40px #2fb38a33}
 @media (max-width:860px){.nx{grid-template-columns:1fr}.nx .art{order:-1;height:auto}.nx .txt{padding:26px 22px 30px}}
 
 /* em construção */
@@ -239,8 +243,8 @@ footer a{color:var(--gold)}
 
 <section>
   <div class="wrap">
-    <h2>Prossimo lancio</h2>
-    <p class="sub">Quasi pronta: la stiamo già provando.</p>
+    <h2>Prossimi lanci</h2>
+    <p class="sub">Quasi pronte: le stiamo già provando.</p>
     <article class="nx">
       <div class="txt">
         <span class="tagn">Presto</span>
@@ -259,6 +263,24 @@ footer a{color:var(--gold)}
       </div>
       <img class="art" src="../img/desenhar-capa.jpg" alt="Tablet e telefono con una fattoria in 3D, pastelli e palloncini" width="1200" height="630" loading="lazy">
     </article>
+    <article class="nx ouv">
+      <div class="txt">
+        <span class="tagn">Presto</span>
+        <div class="head">
+          <img class="icon" src="../img/brincar-icon.png" alt="" width="76" height="76" loading="lazy">
+          <div><h3>Giocare ad Ascoltare</h3><span class="age">Dai 4 anni</span></div>
+        </div>
+        <p>Il telefono dà il via e il gioco avviene lontano dallo schermo: il bambino cerca cose in casa e inventa la storia con un adulto. 9 avventure pronte, più il gioco inventato insieme. All’ora della nanna, 10 storie tranquille che il bambino sceglie sdraiato, senza alzarsi dal letto.</p>
+        <ul class="facts">
+          <li>Senza pubblicità</li>
+          <li>Senza account</li>
+          <li>Con un adulto vicino</li>
+          <li>In portoghese</li>
+        </ul>
+        <span class="cta">Presto su App Store e Google Play<small>Per iPhone e Android</small></span>
+      </div>
+      <img class="art" src="../img/brincar-capa.jpg" alt="Un soggiorno soleggiato pronto per una caccia al tesoro e la cameretta di notte, con una lucciola" width="1200" height="630" loading="lazy">
+    </article>
   </div>
 </section>
 
@@ -272,12 +294,6 @@ footer a{color:var(--gold)}
         <div class="em" aria-hidden="true">📖✨</div>
         <h3>Fluidità</h3>
         <p>Per chi impara a leggere: la storia è muta e coperta di nebbia, e prende vita quando il bambino la legge ad alta voce.</p>
-      </article>
-      <article class="tile ouv">
-        <span class="badge">Presto</span>
-        <div class="em" aria-hidden="true">👂🏠</div>
-        <h3>Giocare ad Ascoltare</h3>
-        <p>Il telefono dà il via e il gioco avviene lontano dallo schermo: cacce in casa e storie tranquille per la nanna.</p>
       </article>
     </div>
   </div>

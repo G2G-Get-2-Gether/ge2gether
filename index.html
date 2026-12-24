@@ -122,12 +122,16 @@ h3{font:900 26px/1.15 'Nunito';margin:0}
 .nx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:0;margin-top:30px;border-radius:30px;overflow:hidden;background:linear-gradient(135deg,#fff1c4,#fbe3a0);box-shadow:0 10px 0 #0000000d,0 18px 40px #c9951f33}
 .nx .txt{padding:34px 36px}
 .nx .head .icon{margin-top:0}
+/* nos cartões das lojas o ícone sobe sobre a imagem sempre do mesmo jeito, com título de 1 ou 2 linhas */
+.card .head{align-items:flex-start}.card .head .icon{margin-top:-44px}.card .head>div{padding-top:6px}
 .nx .tagn{display:inline-block;font:900 14px/1 'Nunito';letter-spacing:.08em;text-transform:uppercase;background:var(--pink);color:#fff;border-radius:999px;padding:9px 14px;box-shadow:0 4px 0 #c43f74;margin-bottom:18px}
 .nx p{margin:14px 0 0}
 .nx .facts li{background:#ffffffa6}
 .nx .cta{display:inline-block;margin-top:20px;font:800 16px/1.2 'Nunito';background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px}
 .nx .cta small{display:block;font-weight:600;opacity:.8;font-size:13px;margin-top:3px}
 .nx .art{width:100%;height:100%;object-fit:cover;aspect-ratio:1200/630}
+.nx+.nx{margin-top:26px}
+.nx.ouv{background:linear-gradient(135deg,#e2f4ec,#b9e4d2);box-shadow:0 10px 0 #0000000d,0 18px 40px #2fb38a33}
 @media (max-width:860px){.nx{grid-template-columns:1fr}.nx .art{order:-1;height:auto}.nx .txt{padding:26px 22px 30px}}
 
 /* em construção */
@@ -245,8 +249,8 @@ footer a{color:var(--gold)}
 
 <section>
   <div class="wrap">
-    <h2>Next launch</h2>
-    <p class="sub">Almost ready: we are testing it now.</p>
+    <h2>Next launches</h2>
+    <p class="sub">Almost ready: we are testing them now.</p>
     <article class="nx">
       <div class="txt">
         <span class="tagn">Soon</span>
@@ -265,6 +269,24 @@ footer a{color:var(--gold)}
       </div>
       <img class="art" src="img/desenhar-capa.jpg" alt="A tablet and a phone showing a 3D farm, with crayons and balloons" width="1200" height="630" loading="lazy">
     </article>
+    <article class="nx ouv">
+      <div class="txt">
+        <span class="tagn">Soon</span>
+        <div class="head">
+          <img class="icon" src="img/brincar-icon.png" alt="" width="76" height="76" loading="lazy">
+          <div><h3>Play by Ear</h3><span class="age">Ages 4 and up</span></div>
+        </div>
+        <p>The phone gets things started and the fun happens away from the screen: the child hunts for things around the house and invents the story with a grown-up. 9 ready-made adventures, plus a game made up together. At bedtime, 10 calm stories the child chooses lying down, without getting out of bed.</p>
+        <ul class="facts">
+          <li>No ads</li>
+          <li>No accounts</li>
+          <li>With a grown-up nearby</li>
+          <li>In Portuguese</li>
+        </ul>
+        <span class="cta">Coming soon to the App Store and Google Play<small>For iPhone and Android</small></span>
+      </div>
+      <img class="art" src="img/brincar-capa.jpg" alt="A sunny living room ready for a treasure hunt and a child’s bedroom at night with a little firefly" width="1200" height="630" loading="lazy">
+    </article>
   </div>
 </section>
 
@@ -278,12 +300,6 @@ footer a{color:var(--gold)}
         <div class="em" aria-hidden="true">📖✨</div>
         <h3>Fluency</h3>
         <p>For early readers: the story is silent and covered in mist, and comes to life when the child reads it aloud.</p>
-      </article>
-      <article class="tile ouv">
-        <span class="badge">Soon</span>
-        <div class="em" aria-hidden="true">👂🏠</div>
-        <h3>Play by Ear</h3>
-        <p>The phone gets things started and the fun happens away from the screen: hunts around the house and calm bedtime stories.</p>
       </article>
     </div>
   </div>

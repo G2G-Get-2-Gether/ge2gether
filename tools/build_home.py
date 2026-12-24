@@ -163,27 +163,51 @@ for _l in T:
 
 # próximo lançamento: Cenários para Desenhar (antes Desenhar com Arte); o nome muda com o idioma (nx_nome)
 PROXIMO = {
-'en': dict(nx_nome='Scenes to Draw', nx_h='Next launch', nx_sub='Almost ready: we are testing it now.', nx_age='Ages 3 and up',
+'en': dict(nx_nome='Scenes to Draw', nx_h='Next launches', nx_sub='Almost ready: we are testing them now.', nx_age='Ages 3 and up',
   nx_txt='Ready-made scenes, your child draws the rest: 35 places in 3D with plenty of empty space, 22 drawing tools and 254 stickers. The tools change with the child’s age. Every scene also comes as a coloring page to print on A4 or Letter.',
   nx_cta='Coming soon to the App Store', nx_dev='For iPhone and iPad', nx_alt='A tablet and a phone showing a 3D farm, with crayons and balloons'),
-'pt': dict(nx_nome='Cenários para Desenhar', nx_h='Próximo lançamento', nx_sub='Quase pronto: já estamos testando.', nx_age='A partir de 3 anos',
+'pt': dict(nx_nome='Cenários para Desenhar', nx_h='Próximos lançamentos', nx_sub='Quase prontos: já estamos testando.', nx_age='A partir de 3 anos',
   nx_txt='Cenários prontos, a criança desenha o resto: 35 lugares em 3D com bastante espaço livre, 22 ferramentas de desenho e 254 adesivos. As ferramentas mudam com a idade da criança. Cada cenário também vira página para colorir, para imprimir em A4 ou Carta.',
   nx_cta='Em breve na App Store', nx_dev='Para iPhone e iPad', nx_alt='Tablet e celular mostrando uma fazenda em 3D, com gizes de cera e balões'),
-'es': dict(nx_nome='Escenarios para Dibujar', nx_h='Próximo lanzamiento', nx_sub='Casi lista: ya la estamos probando.', nx_age='Desde 3 años',
+'es': dict(nx_nome='Escenarios para Dibujar', nx_h='Próximos lanzamientos', nx_sub='Casi listas: ya las estamos probando.', nx_age='Desde 3 años',
   nx_txt='Escenarios listos, el niño dibuja el resto: 35 lugares en 3D con mucho espacio libre, 22 herramientas de dibujo y 254 pegatinas. Las herramientas cambian según la edad del niño. Cada escenario es también una página para colorear que se imprime en A4 o Carta.',
   nx_cta='Próximamente en la App Store', nx_dev='Para iPhone y iPad', nx_alt='Tableta y móvil con una granja en 3D, crayones y globos'),
-'fr': dict(nx_nome='Décors à Dessiner', nx_h='Prochain lancement', nx_sub='Presque prête : nous la testons en ce moment.', nx_age='Dès 3 ans',
+'fr': dict(nx_nome='Décors à Dessiner', nx_h='Prochains lancements', nx_sub='Presque prêtes : nous les testons en ce moment.', nx_age='Dès 3 ans',
   nx_txt="Des décors prêts, l’enfant dessine le reste : 35 lieux en 3D avec beaucoup d’espace libre, 22 outils de dessin et 254 autocollants. Les outils s’adaptent à l’âge de l’enfant. Chaque décor existe aussi en coloriage à imprimer, en A4 ou Lettre.",
   nx_cta="Bientôt sur l’App Store", nx_dev='Pour iPhone et iPad', nx_alt='Tablette et téléphone montrant une ferme en 3D, avec des craies et des ballons'),
 'de': dict(nx_nome='Landschaften zum Malen', nx_h='Als Nächstes', nx_sub='Fast fertig: Wir testen sie gerade.', nx_age='Ab 3 Jahren',
   nx_txt='Fertige Landschaften, dein Kind malt den Rest: 35 Orte in 3D mit viel freiem Platz, 22 Malwerkzeuge und 254 Sticker. Die Werkzeuge passen sich dem Alter des Kindes an. Jede Landschaft gibt es auch als Ausmalbild zum Ausdrucken, in A4 oder Letter.',
   nx_cta='Bald im App Store', nx_dev='Für iPhone und iPad', nx_alt='Tablet und Handy mit einem Bauernhof in 3D, Wachsmalstiften und Luftballons'),
-'it': dict(nx_nome='Scenari da Disegnare', nx_h='Prossimo lancio', nx_sub='Quasi pronta: la stiamo già provando.', nx_age='Dai 3 anni',
+'it': dict(nx_nome='Scenari da Disegnare', nx_h='Prossimi lanci', nx_sub='Quasi pronte: le stiamo già provando.', nx_age='Dai 3 anni',
   nx_txt="Scenari pronti, il bambino disegna il resto: 35 posti in 3D con tanto spazio libero, 22 strumenti da disegno e 254 adesivi. Gli strumenti cambiano con l’età del bambino. Ogni scenario è anche una pagina da colorare da stampare, in A4 o Lettera.",
   nx_cta='Presto su App Store', nx_dev='Per iPhone e iPad', nx_alt='Tablet e telefono con una fattoria in 3D, pastelli e palloncini'),
 }
 for _l in T:
     T[_l].update(PROXIMO[_l])
+
+# segundo próximo lançamento: Brincar de Ouvir (o app só fala português; os outros idiomas avisam)
+OUVIR = {
+'en': dict(ou_age='Ages 4 and up', ou_f1='With a grown-up nearby', ou_f2='In Portuguese',
+  ou_txt='The phone gets things started and the fun happens away from the screen: the child hunts for things around the house and invents the story with a grown-up. 9 ready-made adventures, plus a game made up together. At bedtime, 10 calm stories the child chooses lying down, without getting out of bed.',
+  ou_cta='Coming soon to the App Store and Google Play', ou_dev='For iPhone and Android', ou_alt='A sunny living room ready for a treasure hunt and a child’s bedroom at night with a little firefly'),
+'pt': dict(ou_age='A partir de 4 anos', ou_f1='Com um adulto por perto', ou_f2='Dormir funciona sem internet',
+  ou_txt='O celular dá a partida e a brincadeira acontece fora da tela: a criança procura coisas pela casa e inventa a história junto com o adulto. São 9 aventuras prontas, além da brincadeira inventada juntos. Na hora de dormir, 10 histórias calmas que a criança escolhe deitada, sem sair da cama.',
+  ou_cta='Em breve na App Store e no Google Play', ou_dev='Para iPhone e Android', ou_alt='Uma sala ensolarada pronta para uma caça ao tesouro e o quarto de uma criança à noite, com um vaga-lume'),
+'es': dict(ou_age='Desde 4 años', ou_f1='Con un adulto cerca', ou_f2='En portugués',
+  ou_txt='El móvil da la salida y la diversión ocurre fuera de la pantalla: el niño busca cosas por la casa e inventa la historia con un adulto. 9 aventuras listas, además del juego inventado juntos. A la hora de dormir, 10 historias tranquilas que el niño elige acostado, sin levantarse de la cama.',
+  ou_cta='Próximamente en la App Store y Google Play', ou_dev='Para iPhone y Android', ou_alt='Una sala soleada lista para una búsqueda del tesoro y el cuarto de un niño de noche, con una luciérnaga'),
+'fr': dict(ou_age='Dès 4 ans', ou_f1='Avec un adulte à côté', ou_f2='En portugais',
+  ou_txt="Le téléphone donne le départ et le jeu se passe loin de l’écran : l’enfant cherche des choses dans la maison et invente l’histoire avec un adulte. 9 aventures prêtes, plus le jeu inventé ensemble. Au coucher, 10 histoires calmes que l’enfant choisit allongé, sans sortir du lit.",
+  ou_cta="Bientôt sur l’App Store et Google Play", ou_dev='Pour iPhone et Android', ou_alt='Un salon ensoleillé prêt pour une chasse au trésor et une chambre d’enfant la nuit, avec une luciole'),
+'de': dict(ou_age='Ab 4 Jahren', ou_f1='Mit einem Erwachsenen in der Nähe', ou_f2='Auf Portugiesisch',
+  ou_txt='Das Handy gibt den Startschuss, und der Spaß passiert abseits des Bildschirms: Das Kind sucht Dinge im Haus und erfindet die Geschichte mit einem Erwachsenen. 9 fertige Abenteuer und dazu ein gemeinsam erfundenes Spiel. Zum Schlafengehen 10 ruhige Geschichten, die das Kind im Liegen auswählt, ohne aufzustehen.',
+  ou_cta='Bald im App Store und bei Google Play', ou_dev='Für iPhone und Android', ou_alt='Ein sonniges Wohnzimmer für eine Schatzsuche und ein Kinderzimmer bei Nacht mit einem Glühwürmchen'),
+'it': dict(ou_age='Dai 4 anni', ou_f1='Con un adulto vicino', ou_f2='In portoghese',
+  ou_txt="Il telefono dà il via e il gioco avviene lontano dallo schermo: il bambino cerca cose in casa e inventa la storia con un adulto. 9 avventure pronte, più il gioco inventato insieme. All’ora della nanna, 10 storie tranquille che il bambino sceglie sdraiato, senza alzarsi dal letto.",
+  ou_cta='Presto su App Store e Google Play', ou_dev='Per iPhone e Android', ou_alt='Un soggiorno soleggiato pronto per una caccia al tesoro e la cameretta di notte, con una lucciola'),
+}
+for _l in T:
+    T[_l].update(OUVIR[_l])
 
 # preços só onde a moeda é certa (Brasil, nas duas lojas)
 PRECOS = {'pt': '<div class="prices"><div>Mensal<b>R$ 19,90</b>nos 3 primeiros meses · <s>R$ 39,90</s></div>'
